@@ -1,5 +1,5 @@
 {
-  "written_at_hkt": "2026-11-30 05:04 HKT",
+  "written_at_hkt": "2026-11-30 05:10 HKT",
   "queue": [
     {
       "name": "Lenny's Podcast",
@@ -1165,8 +1165,8 @@
       "playlist_id": "PLbVaWSxd4rLKVsu1jKYPVjB1oMt50bdbm",
       "captions_done": 299,
       "captions_left": 0,
-      "stt_done": 253,
-      "stt_left": 154,
+      "stt_done": 256,
+      "stt_left": 151,
       "videos_total": 410,
       "status": "waiting_stt",
       "label": "Waiting STT"
@@ -2716,21 +2716,6 @@
       "skip": false
     },
     {
-      "last_artifact_mtime": "2026-11-29T20:34:47Z",
-      "id": "PLbVaWSxd4rLKVsu1jKYPVjB1oMt50bdbm",
-      "title": "Crypto",
-      "kind": "playlist",
-      "videos_total": 410,
-      "videos_source": "inventory",
-      "captions_done": 299,
-      "captions_left": 0,
-      "stt_done": 253,
-      "stt_left": 154,
-      "status": "waiting_stt",
-      "label": "Waiting STT",
-      "skip": false
-    },
-    {
       "last_artifact_mtime": "2026-11-26T14:09:05Z",
       "id": "UCaIIFXfdQUYf3OHPIFNDdrQ",
       "title": "Alan",
@@ -2740,6 +2725,21 @@
       "captions_done": 439,
       "captions_left": 0,
       "stt_done": 439,
+      "stt_left": 151,
+      "status": "waiting_stt",
+      "label": "Waiting STT",
+      "skip": false
+    },
+    {
+      "last_artifact_mtime": "2026-11-29T21:07:39Z",
+      "id": "PLbVaWSxd4rLKVsu1jKYPVjB1oMt50bdbm",
+      "title": "Crypto",
+      "kind": "playlist",
+      "videos_total": 410,
+      "videos_source": "inventory",
+      "captions_done": 299,
+      "captions_left": 0,
+      "stt_done": 256,
       "stt_left": 151,
       "status": "waiting_stt",
       "label": "Waiting STT",
