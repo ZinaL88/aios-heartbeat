@@ -1,5 +1,5 @@
 {
-  "written_at_hkt": "2026-11-29 19:09 HKT",
+  "written_at_hkt": "2026-11-29 19:15 HKT",
   "queue": [
     {
       "name": "Lenny's Podcast",
@@ -689,8 +689,8 @@
       "playlist_id": "PLUl4u3cNGP60hI9ATjSFgLZpbNJ7myAg6",
       "captions_done": 266,
       "captions_left": 0,
-      "stt_done": 150,
-      "stt_left": 116,
+      "stt_done": 176,
+      "stt_left": 90,
       "videos_total": 266,
       "status": "waiting_stt",
       "label": "Waiting STT"
@@ -2776,21 +2776,6 @@
       "skip": false
     },
     {
-      "last_artifact_mtime": "2026-11-29T11:09:15Z",
-      "id": "PLUl4u3cNGP60hI9ATjSFgLZpbNJ7myAg6",
-      "title": "MIT RES.6-012 Intro to Probability",
-      "kind": "playlist",
-      "videos_total": 266,
-      "videos_source": "inventory",
-      "captions_done": 266,
-      "captions_left": 0,
-      "stt_done": 150,
-      "stt_left": 116,
-      "status": "waiting_stt",
-      "label": "Waiting STT",
-      "skip": false
-    },
-    {
       "last_artifact_mtime": "2026-11-26T14:09:27Z",
       "id": "UCPpdGTNbIKdiWgxCrbka4Zw",
       "title": "huanyihe777",
@@ -2831,6 +2816,21 @@
       "captions_left": 0,
       "stt_done": 21,
       "stt_left": 91,
+      "status": "waiting_stt",
+      "label": "Waiting STT",
+      "skip": false
+    },
+    {
+      "last_artifact_mtime": "2026-11-29T11:14:48Z",
+      "id": "PLUl4u3cNGP60hI9ATjSFgLZpbNJ7myAg6",
+      "title": "MIT RES.6-012 Intro to Probability",
+      "kind": "playlist",
+      "videos_total": 266,
+      "videos_source": "inventory",
+      "captions_done": 266,
+      "captions_left": 0,
+      "stt_done": 176,
+      "stt_left": 90,
       "status": "waiting_stt",
       "label": "Waiting STT",
       "skip": false
