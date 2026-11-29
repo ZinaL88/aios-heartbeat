@@ -1,5 +1,5 @@
 {
-  "written_at_hkt": "2026-11-29 23:45 HKT",
+  "written_at_hkt": "2026-11-29 23:49 HKT",
   "queue": [
     {
       "name": "Lenny's Podcast",
@@ -1165,8 +1165,8 @@
       "playlist_id": "PLbVaWSxd4rLKVsu1jKYPVjB1oMt50bdbm",
       "captions_done": 299,
       "captions_left": 0,
-      "stt_done": 160,
-      "stt_left": 247,
+      "stt_done": 169,
+      "stt_left": 238,
       "videos_total": 410,
       "status": "waiting_stt",
       "label": "Waiting STT"
@@ -2641,21 +2641,6 @@
       "skip": false
     },
     {
-      "last_artifact_mtime": "2026-11-29T15:35:47Z",
-      "id": "PLbVaWSxd4rLKVsu1jKYPVjB1oMt50bdbm",
-      "title": "Crypto",
-      "kind": "playlist",
-      "videos_total": 410,
-      "videos_source": "inventory",
-      "captions_done": 299,
-      "captions_left": 0,
-      "stt_done": 160,
-      "stt_left": 247,
-      "status": "waiting_stt",
-      "label": "Waiting STT",
-      "skip": false
-    },
-    {
       "last_artifact_mtime": "2026-11-26T14:07:13Z",
       "id": "PL30C54D951E8E1688",
       "title": "Careers",
@@ -2666,6 +2651,21 @@
       "captions_left": 0,
       "stt_done": 40,
       "stt_left": 244,
+      "status": "waiting_stt",
+      "label": "Waiting STT",
+      "skip": false
+    },
+    {
+      "last_artifact_mtime": "2026-11-29T15:48:01Z",
+      "id": "PLbVaWSxd4rLKVsu1jKYPVjB1oMt50bdbm",
+      "title": "Crypto",
+      "kind": "playlist",
+      "videos_total": 410,
+      "videos_source": "inventory",
+      "captions_done": 299,
+      "captions_left": 0,
+      "stt_done": 169,
+      "stt_left": 238,
       "status": "waiting_stt",
       "label": "Waiting STT",
       "skip": false
