@@ -1,5 +1,5 @@
 {
-  "written_at_hkt": "2026-11-30 00:09 HKT",
+  "written_at_hkt": "2026-11-30 00:15 HKT",
   "queue": [
     {
       "name": "Lenny's Podcast",
@@ -1165,8 +1165,8 @@
       "playlist_id": "PLbVaWSxd4rLKVsu1jKYPVjB1oMt50bdbm",
       "captions_done": 299,
       "captions_left": 0,
-      "stt_done": 170,
-      "stt_left": 237,
+      "stt_done": 171,
+      "stt_left": 236,
       "videos_total": 410,
       "status": "waiting_stt",
       "label": "Waiting STT"
@@ -2656,21 +2656,6 @@
       "skip": false
     },
     {
-      "last_artifact_mtime": "2026-11-29T16:04:42Z",
-      "id": "PLbVaWSxd4rLKVsu1jKYPVjB1oMt50bdbm",
-      "title": "Crypto",
-      "kind": "playlist",
-      "videos_total": 410,
-      "videos_source": "inventory",
-      "captions_done": 299,
-      "captions_left": 0,
-      "stt_done": 170,
-      "stt_left": 237,
-      "status": "waiting_stt",
-      "label": "Waiting STT",
-      "skip": false
-    },
-    {
       "last_artifact_mtime": "2026-11-26T14:07:22Z",
       "id": "PLbVaWSxd4rLJjHRT7HNdxoVyzgvAqanTw",
       "title": "Data Science",
@@ -2681,6 +2666,21 @@
       "captions_left": 0,
       "stt_done": 626,
       "stt_left": 237,
+      "status": "waiting_stt",
+      "label": "Waiting STT",
+      "skip": false
+    },
+    {
+      "last_artifact_mtime": "2026-11-29T16:10:11Z",
+      "id": "PLbVaWSxd4rLKVsu1jKYPVjB1oMt50bdbm",
+      "title": "Crypto",
+      "kind": "playlist",
+      "videos_total": 410,
+      "videos_source": "inventory",
+      "captions_done": 299,
+      "captions_left": 0,
+      "stt_done": 171,
+      "stt_left": 236,
       "status": "waiting_stt",
       "label": "Waiting STT",
       "skip": false
