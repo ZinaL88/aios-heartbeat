@@ -1,5 +1,5 @@
 {
-  "written_at_hkt": "2026-11-29 18:41 HKT",
+  "written_at_hkt": "2026-11-29 18:46 HKT",
   "queue": [
     {
       "name": "Lenny's Podcast",
@@ -451,8 +451,8 @@
       "playlist_id": "PLwLhCsXo_YKNQE8C-WHQNCSXg94NmLYgU",
       "captions_done": 132,
       "captions_left": 0,
-      "stt_done": 114,
-      "stt_left": 25,
+      "stt_done": 116,
+      "stt_left": 23,
       "videos_total": 141,
       "status": "waiting_stt",
       "label": "Waiting STT"
@@ -3061,21 +3061,6 @@
       "skip": false
     },
     {
-      "last_artifact_mtime": "2026-11-29T10:41:32Z",
-      "id": "PLwLhCsXo_YKNQE8C-WHQNCSXg94NmLYgU",
-      "title": "⚡️ Framework Thinking & Mental Models ⚡️",
-      "kind": "playlist",
-      "videos_total": 141,
-      "videos_source": "inventory",
-      "captions_done": 132,
-      "captions_left": 0,
-      "stt_done": 114,
-      "stt_left": 25,
-      "status": "waiting_stt",
-      "label": "Waiting STT",
-      "skip": false
-    },
-    {
       "last_artifact_mtime": "2026-11-26T14:07:15Z",
       "id": "PLQVvvaa0QuDcOdF96TBtRtuQksErCEBYZ",
       "title": "Python Programming for Finance",
@@ -3085,6 +3070,21 @@
       "captions_done": 28,
       "captions_left": 0,
       "stt_done": 5,
+      "stt_left": 23,
+      "status": "waiting_stt",
+      "label": "Waiting STT",
+      "skip": false
+    },
+    {
+      "last_artifact_mtime": "2026-11-29T10:41:50Z",
+      "id": "PLwLhCsXo_YKNQE8C-WHQNCSXg94NmLYgU",
+      "title": "⚡️ Framework Thinking & Mental Models ⚡️",
+      "kind": "playlist",
+      "videos_total": 141,
+      "videos_source": "inventory",
+      "captions_done": 132,
+      "captions_left": 0,
+      "stt_done": 116,
       "stt_left": 23,
       "status": "waiting_stt",
       "label": "Waiting STT",
