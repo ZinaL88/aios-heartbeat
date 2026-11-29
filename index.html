@@ -279,18 +279,18 @@ a.act-ref { color:var(--lime); }
 <header class="row">
   <div>
     <h1>HEARTBEAT</h1>
-    <p class="mono" id="pingLine">ping 2026-11-29 21:57 HKT · now —</p>
+    <p class="mono" id="pingLine">ping 2026-11-29 22:03 HKT · now —</p>
     <p class="mono" id="syncLine">Sync pull: ok_https · push: skipped_dirty_or_diverged · publish: ok</p>
     <p class="mono">YouTube video captions/STT and inventory IDs, including inventoried Shorts. Community posts pending: unavailable. Other media have no separate backlog metric.</p>
-    <p class="mono" id="src">index · sandbox port · built 2026-11-29 21:57 HKT · v21 · raw/UI freshness does not verify Pages status artifact</p>
+    <p class="mono" id="src">index · sandbox port · built 2026-11-29 22:03 HKT · v21 · raw/UI freshness does not verify Pages status artifact</p>
     <a class="mono" href="https://raw.githubusercontent.com/ZinaL88/aios-heartbeat/main/history/index.json">Public history (raw main)</a>
     <p class="mono" style="margin:6px 0 0"><a class="lib-link" href="library.html?v=23" style="color:var(--lime);text-decoration:none;font-weight:600">Library</a>
       <span style="color:var(--muted)"> · search transcripts &amp; check schema fields · </span><a class="lib-link" href="machines.html" style="color:var(--lime);text-decoration:none;font-weight:600">Machines &amp; terminal</a><span style="color:var(--muted)"> · </span><a class="lib-link" href="map.html" style="color:var(--lime);text-decoration:none;font-weight:600">Island map (snapshot)</a></p>
   </div>
   <div class="pills" id="livePills">
     <span class="pill on" id="pillPing"><span class="dot"></span>PING —</span>
-    <span class="pill on" id="pillStt"><span class="dot"></span>STT Running</span>
-    <span class="pill done" id="pillCap"><span class="dot"></span>Captions Caught up</span>
+    <span class="pill warn" id="pillStt"><span class="dot"></span>STT Paused</span>
+    <span class="pill warn" id="pillCap"><span class="dot"></span>Captions Paused</span>
   </div>
 </header>
 
@@ -304,8 +304,8 @@ a.act-ref { color:var(--lime); }
 </section>
 
 <section class="now">
-  <div><span class="label">now</span> <span class="body" id="nowBody">STT PLbVaWSxd4rLKVsu1jKYPVjB1oMt50bdbm · captions Caught up</span></div>
-  <span class="mono" id="nowTs">2026-11-29 21:57 HKT</span>
+  <div><span class="label">now</span> <span class="body" id="nowBody">STT Paused · backlog 8379 · captions Paused · backlog 2678</span></div>
+  <span class="mono" id="nowTs">2026-11-29 22:03 HKT</span>
 </section>
 
 <section class="card" id="opsCard">
@@ -361,51 +361,51 @@ a.act-ref { color:var(--lime); }
 
 
 <section class="metrics" id="metrics">
-  <div class="metric"><div class="k">Transcripts on disk</div><div class="v" id="mStt">15537</div><div class="s" id="mSttSub">15537 on disk · 307 pending in worker scope · 8379 pending total (folder sum · 7515 unique video IDs · 290 fresh in worker scope) · Running</div></div>
-  <div class="metric"><div class="k">Captions done</div><div class="v" id="mCap">18430</div><div class="s" id="mCapSub">18430 done · None left in worker scope · 2678 left total (folder sum · 2321 unique video IDs · 0 fresh in worker scope) · Caught up</div></div>
-  <div class="metric" id="mRamCard"><div class="k">RAM free</div><div class="v" id="mRam">9.7G</div><div class="s" id="mRamSub">of 15.6G</div></div>
-  <div class="metric"><div class="k">Ping</div><div class="v" id="mPing">—</div><div class="s" id="mPingSub">2026-11-29 21:57 HKT</div></div>
+  <div class="metric"><div class="k">Transcripts on disk</div><div class="v" id="mStt">15537</div><div class="s" id="mSttSub">15537 on disk · 8379 pending in worker scope · 8379 pending total (folder sum · 7515 unique video IDs · 0 fresh in worker scope) · Paused</div></div>
+  <div class="metric"><div class="k">Captions done</div><div class="v" id="mCap">18430</div><div class="s" id="mCapSub">18430 done · None left in worker scope · 2678 left total (folder sum · 2321 unique video IDs · 0 fresh in worker scope) · Paused</div></div>
+  <div class="metric" id="mRamCard"><div class="k">RAM free</div><div class="v" id="mRam">9.6G</div><div class="s" id="mRamSub">of 15.6G</div></div>
+  <div class="metric"><div class="k">Ping</div><div class="v" id="mPing">—</div><div class="s" id="mPingSub">2026-11-29 22:03 HKT</div></div>
 </section>
 
 <section class="grid2">
   <div class="card">
     <p class="hlabel">WORK</p>
     <div class="work-block">
-      <div class="row"><span class="mono"><span class="pill done" id="capStatePill"><span class="dot"></span><span id="capState">Caught up · captions idle — only STT remains (8379 pending total) · backlog 2678 quarantined (failed IDs; explicit --force to retry)</span></span> CAPTIONS</span></div>
-      <p class="ch" id="capCh">AI 101</p>
+      <div class="row"><span class="mono"><span class="pill warn" id="capStatePill"><span class="dot"></span><span id="capState">Paused · backlog 2678 · captions idle — only STT remains (8379 pending total) · backlog 2678 quarantined (failed IDs; explicit --force to retry) · bot-check cooldown until 2026-11-29 22:12 HKT</span></span> CAPTIONS</span></div>
+      <p class="ch" id="capCh">Paused · backlog 2678 · captions idle — only STT remains (8379 pending total) · backlog 2678 quarantined (failed IDs; explicit --force to retry) · bot-check cooldown until 2026-11-29 22:12 HKT</p>
       <div class="row"><span class="big" id="capNum">18430</span><span class="mono" id="capWorkers">18430 done · 2678 left</span></div>
-      <p class="mono" id="capEta">—</p>
+      <p class="mono" id="capEta">Paused · waiting to resume</p>
     </div>
     <div class="work-block">
-      <div class="row"><span class="mono"><span class="pill on" id="sttStatePill"><span class="dot"></span><span id="sttState">Running</span></span> STT</span></div>
-      <p class="ch" id="sttCh">PLbVaWSxd4rLKVsu1jKYPVjB1oMt50bdbm</p>
-      <div class="row"><span class="big" id="sttNum">15537</span><span class="mono" id="sttFile">15537 on disk · 307 pending in worker scope · 8379 pending total (folder sum · 7515 unique video IDs · 290 fresh in worker scope)</span></div>
-      <p class="mono" id="sttEta">still running · ETA slipped 2026-12-05 00:45 HKT</p>
-      <p class="mono" id="sttDisk">15537 transcripts on disk · RAM 9.7 of 15.6G · load 3.87</p>
+      <div class="row"><span class="mono"><span class="pill warn" id="sttStatePill"><span class="dot"></span><span id="sttState">Paused · backlog 8379 · queue missed 3 eligible items — out of queue, needs owner keep-list decision · backlog 3588 quarantined (failed IDs; explicit --force to retry) · bot-check cooldown until 2026-11-29 22:12 HKT</span></span> STT</span></div>
+      <p class="ch" id="sttCh">Paused · backlog 8379 · queue missed 3 eligible items — out of queue, needs owner keep-list decision · backlog 3588 quarantined (failed IDs; explicit --force to retry) · bot-check cooldown until 2026-11-29 22:12 HKT</p>
+      <div class="row"><span class="big" id="sttNum">15537</span><span class="mono" id="sttFile">15537 on disk · 8379 pending in worker scope · 8379 pending total (folder sum · 7515 unique video IDs · 0 fresh in worker scope)</span></div>
+      <p class="mono overdue" id="sttEta">Paused · ETA frozen (not a crash)</p>
+      <p class="mono" id="sttDisk">15537 transcripts on disk · RAM 9.6 of 15.6G · load 2.61</p>
     </div>
   </div>
 
   <div class="card">
     <p class="hlabel">BOX · HEARTBEAT</p>
     <ul class="kv" id="boxKv">
-      <li><span>RAM free</span><span id="boxRam">9.7 of 15.6G</span></li>
-      <li><span>Load</span><span id="boxLoad">3.87</span></li>
-      <li><span>Disk</span><span id="boxDisk">92G</span></li>
-      <li><span>Tmp</span><span id="boxTmp">33M</span></li>
-      <li><span>Cookies</span><span id="boxCookies">stale · 71.8h</span></li>
-      <li><span>Next ping</span><span id="boxCron">2026-11-29 22:00 HKT</span></li>
-      <li><span>Jobs</span><span id="boxJobs">Whisper on · captions retry circuit open on 3 target(s), next retry 2026-11-29 21:47 HKT</span></li>
+      <li><span>RAM free</span><span id="boxRam">9.6 of 15.6G</span></li>
+      <li><span>Load</span><span id="boxLoad">2.61</span></li>
+      <li><span>Disk</span><span id="boxDisk">91G</span></li>
+      <li><span>Tmp</span><span id="boxTmp">41M</span></li>
+      <li><span>Cookies</span><span id="boxCookies">stale · 71.9h</span></li>
+      <li><span>Next ping</span><span id="boxCron">2026-11-29 22:05 HKT</span></li>
+      <li><span>Jobs</span><span id="boxJobs">blocked — YouTube bot-check cooldown until 2026-11-29 22:12 HKT (exit 76)</span></li>
       <li><span>RAM gate</span><span id="boxGate">6.0G</span></li>
     </ul>
     <div class="pills" style="margin-top:10px" id="boxPills">
-      <span class="pill on" id="boxPillStt"><span class="dot"></span>STT Running</span>
-      <span class="pill done" id="boxPillCap"><span class="dot"></span>Captions Caught up</span>
+      <span class="pill warn" id="boxPillStt"><span class="dot"></span>STT Paused</span>
+      <span class="pill warn" id="boxPillCap"><span class="dot"></span>Captions Paused</span>
       <span class="pill warn" id="boxPillChrome"><span class="dot"></span>chrome_heavy blocked</span>
     </div>
     <p class="hlabel" style="margin-top:14px">RAM TOP</p>
-    <ul id="ramTop"><li><span class="mono">4.71G</span> · chrome ×27</li><li><span class="mono">4.0G</span> · node ×58</li><li><span class="mono">0.49G</span> · Xvfb ×4</li><li><span class="mono">0.34G</span> · xfce4-panel ×4</li><li><span class="mono">0.18G</span> · xfwm4 ×4</li><li><span class="mono">0.13G</span> · bash ×58</li><li><span class="mono">0.12G</span> · python3 ×5</li><li><span class="mono">0.12G</span> · orbitd ×1</li></ul>
+    <ul id="ramTop"><li><span class="mono">5.47G</span> · chrome ×29</li><li><span class="mono">4.1G</span> · node ×58</li><li><span class="mono">0.49G</span> · Xvfb ×4</li><li><span class="mono">0.34G</span> · xfce4-panel ×4</li><li><span class="mono">0.18G</span> · xfwm4 ×4</li><li><span class="mono">0.13G</span> · python3 ×5</li><li><span class="mono">0.13G</span> · bash ×58</li><li><span class="mono">0.12G</span> · orbitd ×1</li></ul>
     <p class="hlabel" style="margin-top:14px">REBOOST LOG</p>
-    <ul id="reboostLog"><li class="mono">2026-11-29T13:57:07Z captions after fill running=0</li><li class="mono">2026-11-29T13:57:07Z STT already running — no second Whisper</li><li class="mono">backfill-captions.log: Nothing to do.</li><li class="mono">&quot;already_done&quot;: 26,</li><li class="mono">&quot;dry_run&quot;: false</li><li class="mono">}</li><li class="mono">Nothing to do.</li></ul>
+    <ul id="reboostLog"><li class="mono">2026-11-29T14:03:01Z captions after fill running=0</li><li class="mono">2026-11-29T14:03:01Z skip stt — no channel</li><li class="mono">backfill-captions.log: Nothing to do.</li><li class="mono">&quot;already_done&quot;: 26,</li><li class="mono">&quot;dry_run&quot;: false</li><li class="mono">}</li><li class="mono">Nothing to do.</li></ul>
     <p class="hlabel" style="margin-top:14px">SAFE NEXT</p>
     <ul id="safeNext"><li>plan-b: captions worker (cpu_light, RAM&gt;=1.2G) parallel to one Whisper (ram_heavy, RAM&gt;=6G)</li><li>plan-c: multi-adapter spine — YouTube / X / LinkedIn / HN / manual share on the same SourceAsset contract (see systems/insight-intake-adapter-poc.md)</li></ul>
   </div>
@@ -414,7 +414,7 @@ a.act-ref { color:var(--lime); }
 <section class="card" id="progressCard">
   <p class="hlabel">PROGRESS · CUMULATIVE</p>
   <div class="prog-grid">
-    <div class="prog-stat"><div class="k">STT</div><div class="v" id="pSttDone">15537</div><div class="s" id="pSttSub">8379 pending total (folder sum · 7515 unique video IDs · 290 fresh in worker scope)</div></div>
+    <div class="prog-stat"><div class="k">STT</div><div class="v" id="pSttDone">15537</div><div class="s" id="pSttSub">8379 pending total (folder sum · 7515 unique video IDs · 0 fresh in worker scope)</div></div>
     <div class="prog-stat"><div class="k">Captions</div><div class="v" id="pCapDone">18430</div><div class="s" id="pCapSub">2678 left (folder sum · 2321 unique video IDs · 0 fresh in worker scope) · 27067 total</div></div>
     <div class="prog-stat"><div class="k">Channels touched</div><div class="v" id="pChN">120</div><div class="s" id="pChSub">with any done on disk</div></div>
     <div class="prog-stat"><div class="k">Caption files</div><div class="v" id="pCapFiles">27038</div><div class="s">vtt/srt on disk</div></div>
