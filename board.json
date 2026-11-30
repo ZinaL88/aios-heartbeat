@@ -1,5 +1,5 @@
 {
-  "written_at_hkt": "2026-12-01 00:39 HKT",
+  "written_at_hkt": "2026-12-01 00:45 HKT",
   "queue": [
     {
       "name": "Lenny's Podcast",
@@ -1487,8 +1487,8 @@
       "playlist_id": "PLuGHfVNSITJf8-v_CISdmnH46QrygUcdK",
       "captions_done": 9,
       "captions_left": 0,
-      "stt_done": 6,
-      "stt_left": 27,
+      "stt_done": 8,
+      "stt_left": 25,
       "videos_total": 34,
       "status": "waiting_stt",
       "label": "Waiting STT"
@@ -2986,21 +2986,6 @@
       "skip": false
     },
     {
-      "last_artifact_mtime": "2026-11-30T16:03:16Z",
-      "id": "PLuGHfVNSITJf8-v_CISdmnH46QrygUcdK",
-      "title": "Emerging Leaders Initiative: Leadership Lab",
-      "kind": "playlist",
-      "videos_total": 34,
-      "videos_source": "inventory",
-      "captions_done": 9,
-      "captions_left": 0,
-      "stt_done": 6,
-      "stt_left": 27,
-      "status": "waiting_stt",
-      "label": "Waiting STT",
-      "skip": false
-    },
-    {
       "last_artifact_mtime": null,
       "id": "PL2SOU6wwxB0v1kQTpqpuuDKIHmXHRAmeU",
       "title": "Algorithms for Big Data (COMPSCI 229r)",
@@ -3010,6 +2995,21 @@
       "captions_done": 0,
       "captions_left": 0,
       "stt_done": 0,
+      "stt_left": 25,
+      "status": "waiting_stt",
+      "label": "Waiting STT",
+      "skip": false
+    },
+    {
+      "last_artifact_mtime": "2026-11-30T16:41:09Z",
+      "id": "PLuGHfVNSITJf8-v_CISdmnH46QrygUcdK",
+      "title": "Emerging Leaders Initiative: Leadership Lab",
+      "kind": "playlist",
+      "videos_total": 34,
+      "videos_source": "inventory",
+      "captions_done": 9,
+      "captions_left": 0,
+      "stt_done": 8,
       "stt_left": 25,
       "status": "waiting_stt",
       "label": "Waiting STT",
