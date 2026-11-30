@@ -1,5 +1,5 @@
 {
-  "written_at_hkt": "2026-11-30 16:35 HKT",
+  "written_at_hkt": "2026-11-30 16:39 HKT",
   "queue": [
     {
       "name": "Lenny's Podcast",
@@ -1317,10 +1317,10 @@
       "videos": 1429,
       "skip": false,
       "playlist_id": "PLbVaWSxd4rLJjHRT7HNdxoVyzgvAqanTw",
-      "captions_done": 1176,
+      "captions_done": 1178,
       "captions_left": 0,
-      "stt_done": 648,
-      "stt_left": 215,
+      "stt_done": 650,
+      "stt_left": 213,
       "videos_total": 1429,
       "status": "waiting_stt",
       "label": "Waiting STT"
@@ -2641,16 +2641,16 @@
       "skip": false
     },
     {
-      "last_artifact_mtime": "2026-11-30T08:34:21Z",
+      "last_artifact_mtime": "2026-11-30T08:39:06Z",
       "id": "PLbVaWSxd4rLJjHRT7HNdxoVyzgvAqanTw",
       "title": "Data Science",
       "kind": "playlist",
       "videos_total": 1429,
       "videos_source": "inventory",
-      "captions_done": 1176,
+      "captions_done": 1178,
       "captions_left": 0,
-      "stt_done": 648,
-      "stt_left": 215,
+      "stt_done": 650,
+      "stt_left": 213,
       "status": "waiting_stt",
       "label": "Waiting STT",
       "skip": false
