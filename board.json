@@ -1,5 +1,5 @@
 {
-  "written_at_hkt": "2026-12-01 03:44 HKT",
+  "written_at_hkt": "2026-12-01 03:49 HKT",
   "queue": [
     {
       "name": "Lenny's Podcast",
@@ -1459,8 +1459,8 @@
       "playlist_id": "PL30C54D951E8E1688",
       "captions_done": 166,
       "captions_left": 0,
-      "stt_done": 117,
-      "stt_left": 167,
+      "stt_done": 126,
+      "stt_left": 158,
       "videos_total": 284,
       "status": "waiting_stt",
       "label": "Waiting STT"
@@ -2641,21 +2641,6 @@
       "skip": false
     },
     {
-      "last_artifact_mtime": "2026-11-30T19:43:36Z",
-      "id": "PL30C54D951E8E1688",
-      "title": "Careers",
-      "kind": "playlist",
-      "videos_total": 284,
-      "videos_source": "inventory",
-      "captions_done": 166,
-      "captions_left": 0,
-      "stt_done": 117,
-      "stt_left": 167,
-      "status": "waiting_stt",
-      "label": "Waiting STT",
-      "skip": false
-    },
-    {
       "last_artifact_mtime": "2026-11-30T11:59:21Z",
       "id": "PLbVaWSxd4rLJjHRT7HNdxoVyzgvAqanTw",
       "title": "Data Science",
@@ -2681,6 +2666,21 @@
       "captions_left": 0,
       "stt_done": 615,
       "stt_left": 163,
+      "status": "waiting_stt",
+      "label": "Waiting STT",
+      "skip": false
+    },
+    {
+      "last_artifact_mtime": "2026-11-30T19:49:21Z",
+      "id": "PL30C54D951E8E1688",
+      "title": "Careers",
+      "kind": "playlist",
+      "videos_total": 284,
+      "videos_source": "inventory",
+      "captions_done": 166,
+      "captions_left": 0,
+      "stt_done": 126,
+      "stt_left": 158,
       "status": "waiting_stt",
       "label": "Waiting STT",
       "skip": false
