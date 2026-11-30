@@ -1,9 +1,9 @@
 {
-  "built_at_hkt": "2026-11-30 17:15 HKT",
-  "built_at_utc": "2026-11-30T09:15:03Z",
+  "built_at_hkt": "2026-12-01 00:29 HKT",
+  "built_at_utc": "2026-11-30T16:29:20Z",
   "items": 26245,
-  "transcripts_indexed": 17569,
-  "schema_gaps": 25487,
+  "transcripts_indexed": 17691,
+  "schema_gaps": 25586,
   "channels": 128,
   "local_search_url": "./library-search.html",
   "how": "Phone/public search: ./library-search.html. Do not use localhost as a board CTA.",
@@ -26,7 +26,7 @@
       "channel_id": "PLbVaWSxd4rLJjHRT7HNdxoVyzgvAqanTw",
       "channel_name": "Data Science",
       "item_count": 1391,
-      "transcript_count": 642,
+      "transcript_count": 680,
       "schema_gap_count": 1391
     },
     {
