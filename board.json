@@ -1,5 +1,5 @@
 {
-  "written_at_hkt": "2026-11-30 22:45 HKT",
+  "written_at_hkt": "2026-11-30 22:49 HKT",
   "queue": [
     {
       "name": "Lenny's Podcast",
@@ -731,8 +731,8 @@
       "playlist_id": "PLQVvvaa0QuDcOdF96TBtRtuQksErCEBYZ",
       "captions_done": 28,
       "captions_left": 0,
-      "stt_done": 15,
-      "stt_left": 13,
+      "stt_done": 17,
+      "stt_left": 11,
       "videos_total": 28,
       "status": "waiting_stt",
       "label": "Waiting STT"
@@ -3151,7 +3151,7 @@
       "skip": false
     },
     {
-      "last_artifact_mtime": "2026-11-30T14:45:00Z",
+      "last_artifact_mtime": "2026-11-30T14:45:49Z",
       "id": "PLQVvvaa0QuDcOdF96TBtRtuQksErCEBYZ",
       "title": "Python Programming for Finance",
       "kind": "playlist",
@@ -3159,8 +3159,8 @@
       "videos_source": "inventory",
       "captions_done": 28,
       "captions_left": 0,
-      "stt_done": 15,
-      "stt_left": 13,
+      "stt_done": 17,
+      "stt_left": 11,
       "status": "waiting_stt",
       "label": "Waiting STT",
       "skip": false
