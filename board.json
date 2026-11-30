@@ -1,5 +1,5 @@
 {
-  "written_at_hkt": "2026-11-30 15:08 HKT",
+  "written_at_hkt": "2026-11-30 15:13 HKT",
   "queue": [
     {
       "name": "Lenny's Podcast",
@@ -465,8 +465,8 @@
       "playlist_id": "PLQHTakJAwGLMQxKVlKUVpC7aiYTZ2j2J9",
       "captions_done": 408,
       "captions_left": 0,
-      "stt_done": 391,
-      "stt_left": 22,
+      "stt_done": 392,
+      "stt_left": 21,
       "videos_total": 414,
       "status": "waiting_stt",
       "label": "Waiting STT"
@@ -3046,21 +3046,6 @@
       "skip": false
     },
     {
-      "last_artifact_mtime": "2026-11-30T07:08:03Z",
-      "id": "PLQHTakJAwGLMQxKVlKUVpC7aiYTZ2j2J9",
-      "title": "The Startup Ideas Podcast Episodes",
-      "kind": "playlist",
-      "videos_total": 414,
-      "videos_source": "inventory",
-      "captions_done": 408,
-      "captions_left": 0,
-      "stt_done": 391,
-      "stt_left": 22,
-      "status": "waiting_stt",
-      "label": "Waiting STT",
-      "skip": false
-    },
-    {
       "last_artifact_mtime": "2026-11-27T17:12:40Z",
       "id": "PLbVaWSxd4rLIubdgaPKg0yZIrDZ2ASlSO",
       "title": "LLM / AI",
@@ -3100,6 +3085,21 @@
       "captions_done": 22,
       "captions_left": 0,
       "stt_done": 1,
+      "stt_left": 21,
+      "status": "waiting_stt",
+      "label": "Waiting STT",
+      "skip": false
+    },
+    {
+      "last_artifact_mtime": "2026-11-30T07:08:10Z",
+      "id": "PLQHTakJAwGLMQxKVlKUVpC7aiYTZ2j2J9",
+      "title": "The Startup Ideas Podcast Episodes",
+      "kind": "playlist",
+      "videos_total": 414,
+      "videos_source": "inventory",
+      "captions_done": 408,
+      "captions_left": 0,
+      "stt_done": 392,
       "stt_left": 21,
       "status": "waiting_stt",
       "label": "Waiting STT",
