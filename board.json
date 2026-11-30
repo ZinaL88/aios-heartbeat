@@ -1,5 +1,5 @@
 {
-  "written_at_hkt": "2026-11-30 22:40 HKT",
+  "written_at_hkt": "2026-11-30 22:45 HKT",
   "queue": [
     {
       "name": "Lenny's Podcast",
@@ -731,8 +731,8 @@
       "playlist_id": "PLQVvvaa0QuDcOdF96TBtRtuQksErCEBYZ",
       "captions_done": 28,
       "captions_left": 0,
-      "stt_done": 14,
-      "stt_left": 14,
+      "stt_done": 15,
+      "stt_left": 13,
       "videos_total": 28,
       "status": "waiting_stt",
       "label": "Waiting STT"
@@ -3106,21 +3106,6 @@
       "skip": false
     },
     {
-      "last_artifact_mtime": "2026-11-30T14:37:58Z",
-      "id": "PLQVvvaa0QuDcOdF96TBtRtuQksErCEBYZ",
-      "title": "Python Programming for Finance",
-      "kind": "playlist",
-      "videos_total": 28,
-      "videos_source": "inventory",
-      "captions_done": 28,
-      "captions_left": 0,
-      "stt_done": 14,
-      "stt_left": 14,
-      "status": "waiting_stt",
-      "label": "Waiting STT",
-      "skip": false
-    },
-    {
       "last_artifact_mtime": "2026-11-29T08:51:48Z",
       "id": "PLbVaWSxd4rLI-VJHIosfjDSggCEhfZqgx",
       "title": "Statistics",
@@ -3160,6 +3145,21 @@
       "captions_done": 0,
       "captions_left": 0,
       "stt_done": 0,
+      "stt_left": 13,
+      "status": "waiting_stt",
+      "label": "Waiting STT",
+      "skip": false
+    },
+    {
+      "last_artifact_mtime": "2026-11-30T14:45:00Z",
+      "id": "PLQVvvaa0QuDcOdF96TBtRtuQksErCEBYZ",
+      "title": "Python Programming for Finance",
+      "kind": "playlist",
+      "videos_total": 28,
+      "videos_source": "inventory",
+      "captions_done": 28,
+      "captions_left": 0,
+      "stt_done": 15,
       "stt_left": 13,
       "status": "waiting_stt",
       "label": "Waiting STT",
