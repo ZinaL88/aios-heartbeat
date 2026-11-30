@@ -1,5 +1,5 @@
 {
-  "written_at_hkt": "2026-11-30 13:45 HKT",
+  "written_at_hkt": "2026-11-30 13:50 HKT",
   "queue": [
     {
       "name": "Lenny's Podcast",
@@ -463,10 +463,10 @@
       "videos": 412,
       "skip": false,
       "playlist_id": "PLQHTakJAwGLMQxKVlKUVpC7aiYTZ2j2J9",
-      "captions_done": 405,
+      "captions_done": 406,
       "captions_left": 0,
-      "stt_done": 119,
-      "stt_left": 294,
+      "stt_done": 145,
+      "stt_left": 268,
       "videos_total": 414,
       "status": "waiting_stt",
       "label": "Waiting STT"
@@ -2611,16 +2611,16 @@
       "skip": false
     },
     {
-      "last_artifact_mtime": "2026-11-30T05:45:04Z",
+      "last_artifact_mtime": "2026-11-30T05:50:00Z",
       "id": "PLQHTakJAwGLMQxKVlKUVpC7aiYTZ2j2J9",
       "title": "The Startup Ideas Podcast Episodes",
       "kind": "playlist",
       "videos_total": 414,
       "videos_source": "inventory",
-      "captions_done": 405,
+      "captions_done": 406,
       "captions_left": 0,
-      "stt_done": 119,
-      "stt_left": 294,
+      "stt_done": 145,
+      "stt_left": 268,
       "status": "waiting_stt",
       "label": "Waiting STT",
       "skip": false
