@@ -1,5 +1,5 @@
 {
-  "written_at_hkt": "2026-12-01 03:04 HKT",
+  "written_at_hkt": "2026-12-01 03:09 HKT",
   "queue": [
     {
       "name": "Lenny's Podcast",
@@ -1459,8 +1459,8 @@
       "playlist_id": "PL30C54D951E8E1688",
       "captions_done": 165,
       "captions_left": 0,
-      "stt_done": 54,
-      "stt_left": 230,
+      "stt_done": 58,
+      "stt_left": 226,
       "videos_total": 284,
       "status": "waiting_stt",
       "label": "Waiting STT"
@@ -2626,7 +2626,7 @@
       "skip": false
     },
     {
-      "last_artifact_mtime": "2026-11-30T18:51:52Z",
+      "last_artifact_mtime": "2026-11-30T19:09:09Z",
       "id": "PL30C54D951E8E1688",
       "title": "Careers",
       "kind": "playlist",
@@ -2634,8 +2634,8 @@
       "videos_source": "inventory",
       "captions_done": 165,
       "captions_left": 0,
-      "stt_done": 54,
-      "stt_left": 230,
+      "stt_done": 58,
+      "stt_left": 226,
       "status": "waiting_stt",
       "label": "Waiting STT",
       "skip": false
