@@ -1,5 +1,5 @@
 {
-  "written_at_hkt": "2026-12-01 06:03 HKT",
+  "written_at_hkt": "2026-12-01 06:09 HKT",
   "queue": [
     {
       "name": "Lenny's Podcast",
@@ -479,8 +479,8 @@
       "playlist_id": "PLKFtWHNRC24QO4lx-I3Ajsscg5eiibJ8-",
       "captions_done": 523,
       "captions_left": 0,
-      "stt_done": 44,
-      "stt_left": 734,
+      "stt_done": 45,
+      "stt_left": 733,
       "videos_total": 778,
       "status": "waiting_stt",
       "label": "Waiting STT"
@@ -2506,7 +2506,7 @@
       "skip": false
     },
     {
-      "last_artifact_mtime": "2026-11-30T21:50:27Z",
+      "last_artifact_mtime": "2026-11-30T22:06:53Z",
       "id": "PLKFtWHNRC24QO4lx-I3Ajsscg5eiibJ8-",
       "title": "下班經濟學",
       "kind": "playlist",
@@ -2514,8 +2514,8 @@
       "videos_source": "inventory",
       "captions_done": 523,
       "captions_left": 0,
-      "stt_done": 44,
-      "stt_left": 734,
+      "stt_done": 45,
+      "stt_left": 733,
       "status": "waiting_stt",
       "label": "Waiting STT",
       "skip": false
