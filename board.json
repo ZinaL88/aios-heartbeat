@@ -1,5 +1,5 @@
 {
-  "written_at_hkt": "2026-11-30 23:00 HKT",
+  "written_at_hkt": "2026-11-30 23:05 HKT",
   "queue": [
     {
       "name": "Lenny's Podcast",
@@ -731,8 +731,8 @@
       "playlist_id": "PLQVvvaa0QuDcOdF96TBtRtuQksErCEBYZ",
       "captions_done": 28,
       "captions_left": 0,
-      "stt_done": 17,
-      "stt_left": 11,
+      "stt_done": 20,
+      "stt_left": 8,
       "videos_total": 28,
       "status": "waiting_stt",
       "label": "Waiting STT"
@@ -773,8 +773,8 @@
       "playlist_id": "PL2SOU6wwxB0v3c46v2ptuDKIHmXHRAmeU",
       "captions_done": 28,
       "captions_left": 0,
-      "stt_done": 2,
-      "stt_left": 26,
+      "stt_done": 3,
+      "stt_left": 25,
       "videos_total": 28,
       "status": "waiting_stt",
       "label": "Waiting STT"
@@ -3001,21 +3001,6 @@
       "skip": false
     },
     {
-      "last_artifact_mtime": "2026-11-26T14:07:13Z",
-      "id": "PL2SOU6wwxB0v3c46v2ptuDKIHmXHRAmeU",
-      "title": "Econ 2450A Public Economics | Raj Chetty",
-      "kind": "playlist",
-      "videos_total": 28,
-      "videos_source": "inventory",
-      "captions_done": 28,
-      "captions_left": 0,
-      "stt_done": 2,
-      "stt_left": 26,
-      "status": "waiting_stt",
-      "label": "Waiting STT",
-      "skip": false
-    },
-    {
       "last_artifact_mtime": null,
       "id": "PL2SOU6wwxB0v1kQTpqpuuDKIHmXHRAmeU",
       "title": "Algorithms for Big Data (COMPSCI 229r)",
@@ -3025,6 +3010,21 @@
       "captions_done": 0,
       "captions_left": 0,
       "stt_done": 0,
+      "stt_left": 25,
+      "status": "waiting_stt",
+      "label": "Waiting STT",
+      "skip": false
+    },
+    {
+      "last_artifact_mtime": "2026-11-30T15:04:51Z",
+      "id": "PL2SOU6wwxB0v3c46v2ptuDKIHmXHRAmeU",
+      "title": "Econ 2450A Public Economics | Raj Chetty",
+      "kind": "playlist",
+      "videos_total": 28,
+      "videos_source": "inventory",
+      "captions_done": 28,
+      "captions_left": 0,
+      "stt_done": 3,
       "stt_left": 25,
       "status": "waiting_stt",
       "label": "Waiting STT",
@@ -3151,21 +3151,6 @@
       "skip": false
     },
     {
-      "last_artifact_mtime": "2026-11-30T14:45:49Z",
-      "id": "PLQVvvaa0QuDcOdF96TBtRtuQksErCEBYZ",
-      "title": "Python Programming for Finance",
-      "kind": "playlist",
-      "videos_total": 28,
-      "videos_source": "inventory",
-      "captions_done": 28,
-      "captions_left": 0,
-      "stt_done": 17,
-      "stt_left": 11,
-      "status": "waiting_stt",
-      "label": "Waiting STT",
-      "skip": false
-    },
-    {
       "last_artifact_mtime": null,
       "id": "PL2AoD3uiT4PftdqMHCt3cmTmt0O2qpv",
       "title": "Computational Journalism (JMSC 6041)",
@@ -3175,6 +3160,21 @@
       "captions_done": 0,
       "captions_left": 0,
       "stt_done": 0,
+      "stt_left": 8,
+      "status": "waiting_stt",
+      "label": "Waiting STT",
+      "skip": false
+    },
+    {
+      "last_artifact_mtime": "2026-11-30T15:04:11Z",
+      "id": "PLQVvvaa0QuDcOdF96TBtRtuQksErCEBYZ",
+      "title": "Python Programming for Finance",
+      "kind": "playlist",
+      "videos_total": 28,
+      "videos_source": "inventory",
+      "captions_done": 28,
+      "captions_left": 0,
+      "stt_done": 20,
       "stt_left": 8,
       "status": "waiting_stt",
       "label": "Waiting STT",
