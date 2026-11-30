@@ -1,5 +1,5 @@
 {
-  "written_at_hkt": "2026-11-30 22:10 HKT",
+  "written_at_hkt": "2026-11-30 22:15 HKT",
   "queue": [
     {
       "name": "Lenny's Podcast",
@@ -745,8 +745,8 @@
       "playlist_id": "PLUl4u3cNGP63UUkfL0onkxF6MYgVa04Fn",
       "captions_done": 23,
       "captions_left": 0,
-      "stt_done": 2,
-      "stt_left": 21,
+      "stt_done": 6,
+      "stt_left": 17,
       "videos_total": 23,
       "status": "waiting_stt",
       "label": "Waiting STT"
@@ -759,8 +759,8 @@
       "playlist_id": "PLUl4u3cNGP601Q2jo-J_3raNCMMs6Jves",
       "captions_done": 22,
       "captions_left": 0,
-      "stt_done": 9,
-      "stt_left": 13,
+      "stt_done": 21,
+      "stt_left": 1,
       "videos_total": 22,
       "status": "waiting_stt",
       "label": "Waiting STT"
@@ -3061,21 +3061,6 @@
       "skip": false
     },
     {
-      "last_artifact_mtime": "2026-11-26T14:07:15Z",
-      "id": "PLUl4u3cNGP63UUkfL0onkxF6MYgVa04Fn",
-      "title": "MIT 15.S12 Blockchain and Money",
-      "kind": "playlist",
-      "videos_total": 23,
-      "videos_source": "inventory",
-      "captions_done": 23,
-      "captions_left": 0,
-      "stt_done": 2,
-      "stt_left": 21,
-      "status": "waiting_stt",
-      "label": "Waiting STT",
-      "skip": false
-    },
-    {
       "last_artifact_mtime": "2026-11-30T07:34:35Z",
       "id": "PLQHTakJAwGLMQxKVlKUVpC7aiYTZ2j2J9",
       "title": "The Startup Ideas Podcast Episodes",
@@ -3101,6 +3086,21 @@
       "captions_left": 0,
       "stt_done": 12,
       "stt_left": 18,
+      "status": "waiting_stt",
+      "label": "Waiting STT",
+      "skip": false
+    },
+    {
+      "last_artifact_mtime": "2026-11-30T14:14:54Z",
+      "id": "PLUl4u3cNGP63UUkfL0onkxF6MYgVa04Fn",
+      "title": "MIT 15.S12 Blockchain and Money",
+      "kind": "playlist",
+      "videos_total": 23,
+      "videos_source": "inventory",
+      "captions_done": 23,
+      "captions_left": 0,
+      "stt_done": 6,
+      "stt_left": 17,
       "status": "waiting_stt",
       "label": "Waiting STT",
       "skip": false
@@ -3175,21 +3175,6 @@
       "captions_done": 0,
       "captions_left": 0,
       "stt_done": 0,
-      "stt_left": 13,
-      "status": "waiting_stt",
-      "label": "Waiting STT",
-      "skip": false
-    },
-    {
-      "last_artifact_mtime": "2026-11-30T13:52:49Z",
-      "id": "PLUl4u3cNGP601Q2jo-J_3raNCMMs6Jves",
-      "title": "MIT 18.642 Math for Finance",
-      "kind": "playlist",
-      "videos_total": 22,
-      "videos_source": "inventory",
-      "captions_done": 22,
-      "captions_left": 0,
-      "stt_done": 9,
       "stt_left": 13,
       "status": "waiting_stt",
       "label": "Waiting STT",
@@ -3370,6 +3355,21 @@
       "captions_done": 371,
       "captions_left": 0,
       "stt_done": 371,
+      "stt_left": 1,
+      "status": "waiting_stt",
+      "label": "Waiting STT",
+      "skip": false
+    },
+    {
+      "last_artifact_mtime": "2026-11-30T14:13:25Z",
+      "id": "PLUl4u3cNGP601Q2jo-J_3raNCMMs6Jves",
+      "title": "MIT 18.642 Math for Finance",
+      "kind": "playlist",
+      "videos_total": 22,
+      "videos_source": "inventory",
+      "captions_done": 22,
+      "captions_left": 0,
+      "stt_done": 21,
       "stt_left": 1,
       "status": "waiting_stt",
       "label": "Waiting STT",
