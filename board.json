@@ -1,5 +1,5 @@
 {
-  "written_at_hkt": "2026-11-30 23:40 HKT",
+  "written_at_hkt": "2026-11-30 23:47 HKT",
   "queue": [
     {
       "name": "Lenny's Podcast",
@@ -773,8 +773,8 @@
       "playlist_id": "PL2SOU6wwxB0v3c46v2ptuDKIHmXHRAmeU",
       "captions_done": 28,
       "captions_left": 0,
-      "stt_done": 16,
-      "stt_left": 12,
+      "stt_done": 21,
+      "stt_left": 7,
       "videos_total": 28,
       "status": "waiting_stt",
       "label": "Waiting STT"
@@ -1487,8 +1487,8 @@
       "playlist_id": "PLuGHfVNSITJf8-v_CISdmnH46QrygUcdK",
       "captions_done": 9,
       "captions_left": 0,
-      "stt_done": 0,
-      "stt_left": 33,
+      "stt_done": 4,
+      "stt_left": 29,
       "videos_total": 34,
       "status": "waiting_stt",
       "label": "Waiting STT"
@@ -2986,7 +2986,7 @@
       "skip": false
     },
     {
-      "last_artifact_mtime": "2026-11-26T14:07:25Z",
+      "last_artifact_mtime": "2026-11-30T15:45:21Z",
       "id": "PLuGHfVNSITJf8-v_CISdmnH46QrygUcdK",
       "title": "Emerging Leaders Initiative: Leadership Lab",
       "kind": "playlist",
@@ -2994,8 +2994,8 @@
       "videos_source": "inventory",
       "captions_done": 9,
       "captions_left": 0,
-      "stt_done": 0,
-      "stt_left": 33,
+      "stt_done": 4,
+      "stt_left": 29,
       "status": "waiting_stt",
       "label": "Waiting STT",
       "skip": false
@@ -3136,21 +3136,6 @@
       "skip": false
     },
     {
-      "last_artifact_mtime": "2026-11-30T15:26:35Z",
-      "id": "PL2SOU6wwxB0v3c46v2ptuDKIHmXHRAmeU",
-      "title": "Econ 2450A Public Economics | Raj Chetty",
-      "kind": "playlist",
-      "videos_total": 28,
-      "videos_source": "inventory",
-      "captions_done": 28,
-      "captions_left": 0,
-      "stt_done": 16,
-      "stt_left": 12,
-      "status": "waiting_stt",
-      "label": "Waiting STT",
-      "skip": false
-    },
-    {
       "last_artifact_mtime": null,
       "id": "PL2AoD3uiT4PftdqMHCt3cmTmt0O2qpv",
       "title": "Computational Journalism (JMSC 6041)",
@@ -3176,6 +3161,21 @@
       "captions_left": 0,
       "stt_done": 20,
       "stt_left": 8,
+      "status": "waiting_stt",
+      "label": "Waiting STT",
+      "skip": false
+    },
+    {
+      "last_artifact_mtime": "2026-11-30T15:43:55Z",
+      "id": "PL2SOU6wwxB0v3c46v2ptuDKIHmXHRAmeU",
+      "title": "Econ 2450A Public Economics | Raj Chetty",
+      "kind": "playlist",
+      "videos_total": 28,
+      "videos_source": "inventory",
+      "captions_done": 28,
+      "captions_left": 0,
+      "stt_done": 21,
+      "stt_left": 7,
       "status": "waiting_stt",
       "label": "Waiting STT",
       "skip": false
