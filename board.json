@@ -1,5 +1,5 @@
 {
-  "written_at_hkt": "2026-11-30 09:42 HKT",
+  "written_at_hkt": "2026-11-30 10:06 HKT",
   "queue": [
     {
       "name": "Lenny's Podcast",
@@ -1165,8 +1165,8 @@
       "playlist_id": "PLbVaWSxd4rLKVsu1jKYPVjB1oMt50bdbm",
       "captions_done": 300,
       "captions_left": 0,
-      "stt_done": 268,
-      "stt_left": 139,
+      "stt_done": 269,
+      "stt_left": 138,
       "videos_total": 410,
       "status": "waiting_stt",
       "label": "Waiting STT"
@@ -2731,7 +2731,7 @@
       "skip": false
     },
     {
-      "last_artifact_mtime": "2026-11-30T01:12:29Z",
+      "last_artifact_mtime": "2026-11-30T01:42:41Z",
       "id": "PLbVaWSxd4rLKVsu1jKYPVjB1oMt50bdbm",
       "title": "Crypto",
       "kind": "playlist",
@@ -2739,8 +2739,8 @@
       "videos_source": "inventory",
       "captions_done": 300,
       "captions_left": 0,
-      "stt_done": 268,
-      "stt_left": 139,
+      "stt_done": 269,
+      "stt_left": 138,
       "status": "waiting_stt",
       "label": "Waiting STT",
       "skip": false
