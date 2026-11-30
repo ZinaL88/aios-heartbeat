@@ -1,5 +1,5 @@
 {
-  "written_at_hkt": "2026-11-30 21:10 HKT",
+  "written_at_hkt": "2026-11-30 21:15 HKT",
   "queue": [
     {
       "name": "Lenny's Podcast",
@@ -785,10 +785,10 @@
       "videos": 18,
       "skip": false,
       "playlist_id": "PL39P3XK_jveHWsxFO2JZnMBfeT3wZtKHs",
-      "captions_done": 1,
+      "captions_done": 3,
       "captions_left": 0,
-      "stt_done": 1,
-      "stt_left": 17,
+      "stt_done": 3,
+      "stt_left": 15,
       "videos_total": 18,
       "status": "waiting_stt",
       "label": "Waiting STT"
@@ -3121,21 +3121,6 @@
       "skip": false
     },
     {
-      "last_artifact_mtime": "2026-11-30T13:07:30Z",
-      "id": "PL39P3XK_jveHWsxFO2JZnMBfeT3wZtKHs",
-      "title": "数据科学读书会",
-      "kind": "playlist",
-      "videos_total": 18,
-      "videos_source": "inventory",
-      "captions_done": 1,
-      "captions_left": 0,
-      "stt_done": 1,
-      "stt_left": 17,
-      "status": "waiting_stt",
-      "label": "Waiting STT",
-      "skip": false
-    },
-    {
       "last_artifact_mtime": "2026-11-27T16:00:41Z",
       "id": "PLbVaWSxd4rLIfcZkgBlL3igFyezGeNS1O",
       "title": "Algorithms",
@@ -3145,6 +3130,21 @@
       "captions_done": 50,
       "captions_left": 0,
       "stt_done": 49,
+      "stt_left": 15,
+      "status": "waiting_stt",
+      "label": "Waiting STT",
+      "skip": false
+    },
+    {
+      "last_artifact_mtime": "2026-11-30T13:07:30Z",
+      "id": "PL39P3XK_jveHWsxFO2JZnMBfeT3wZtKHs",
+      "title": "数据科学读书会",
+      "kind": "playlist",
+      "videos_total": 18,
+      "videos_source": "inventory",
+      "captions_done": 3,
+      "captions_left": 0,
+      "stt_done": 3,
       "stt_left": 15,
       "status": "waiting_stt",
       "label": "Waiting STT",
