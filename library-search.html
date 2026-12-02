@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
 <meta http-equiv="Cache-Control" content="no-store"/>
 <title>HEARTBEAT · Library search</title>
-<meta name="aios-library-search-build" content="merge-by-id-v25"/>
+<meta name="aios-library-search-build" content="merge-by-id-v26"/>
 <style>
 :root { --bg:#0e0e0e; --card:#1a1a1a; --fg:#f0f0f0; --muted:#8a8a8a; --lime:#c8f542; --amber:#e8b84a; --red:#f07178; --border:#2a2a2a; }
 * { box-sizing:border-box; }
@@ -268,6 +268,7 @@ pre.fields { white-space:pre-wrap; word-break:break-word; font-size:12px; margin
       const part = await fetchJson("./" + name);
       if(Array.isArray(part)) parts.push(...part);
     }
+    for(const it of parts) stripPrivatePlaylistTags(it);
     return {items: parts, note: "phone shards×" + man.shards.length};
   }
 
@@ -288,9 +289,37 @@ pre.fields { white-space:pre-wrap; word-break:break-word; font-size:12px; margin
     });
   }
 
+  function stripPrivatePlaylistTags(it){
+    if(!it || typeof it !== "object") return it;
+    delete it.my_playlists;
+    delete it.my_playlists_status;
+    return it;
+  }
+
+  function channelPlaylistTitles(it){
+    const refs = Array.isArray(it && it.channel_playlists) ? it.channel_playlists : [];
+    const titles = [];
+    for(const ref of refs){
+      if(ref && typeof ref === "object" && ref.title) titles.push(String(ref.title));
+    }
+    return titles;
+  }
+
+  function publicInLine(it){
+    const names = (it.playlist_names || []).filter(Boolean).concat(channelPlaylistTitles(it));
+    const seen = new Set();
+    const out = [];
+    for(const n of names){
+      if(seen.has(n)) continue;
+      seen.add(n);
+      out.push(n);
+    }
+    return out;
+  }
+
   function matches(it, q){
     if(!q) return true;
-    const blob = [it.title, it.channel_name, it.id, it.channel_id, it.missing_flags, it.transcript_note, (it.playlist_ids||[]).join(" "), (it.playlist_names||[]).join(" ")].join(" ").toLowerCase();
+    const blob = [it.title, it.channel_name, it.id, it.channel_id, it.missing_flags, it.transcript_note, (it.playlist_ids||[]).join(" "), (it.playlist_names||[]).join(" "), channelPlaylistTitles(it).join(" ")].join(" ").toLowerCase();
     return q.split(/\s+/).filter(Boolean).every(tok => blob.includes(tok));
   }
 
@@ -390,6 +419,7 @@ pre.fields { white-space:pre-wrap; word-break:break-word; font-size:12px; margin
       const pl = mergePlaylistFields(rows);
       best.playlist_ids = pl.playlist_ids;
       best.playlist_names = pl.playlist_names;
+      stripPrivatePlaylistTags(best);
       out.push(best);
     }
     return out;
@@ -425,7 +455,7 @@ pre.fields { white-space:pre-wrap; word-break:break-word; font-size:12px; margin
       return `
       <div class="hit" data-id="${id}">
         <h3>${escapeHtml(it.title || "(no title)")}${edited}</h3>
-        <div class="meta">${escapeHtml(it.channel_name||it.channel_id||"")} · ${escapeHtml(it.access||"?")} · ${escapeHtml(it.content_type||"?")} · ${it.has_transcript?"transcript":"no transcript"}${((it.playlist_names||[]).filter(Boolean).length)?(" · in: "+escapeHtml((it.playlist_names||[]).filter(Boolean).join(" · "))):""}</div>
+        <div class="meta">${escapeHtml(it.channel_name||it.channel_id||"")} · ${escapeHtml(it.access||"?")} · ${escapeHtml(it.content_type||"?")} · ${it.has_transcript?"transcript":"no transcript"}${publicInLine(it).length?(" · in: "+escapeHtml(publicInLine(it).join(" · "))):""}</div>
         ${it.has_schema_gap ? `<div class="bad">schema: ${escapeHtml(Array.isArray(it.missing_flags)?it.missing_flags.join(", "):(it.missing_flags||"gap"))}</div>` : ""}
         ${note}
         <div class="actions">
@@ -447,7 +477,7 @@ pre.fields { white-space:pre-wrap; word-break:break-word; font-size:12px; margin
     const required = ['id','channel_id','channel_name','title','url','access','content_type'];
     const preferred = [
       'id','channel_id','channel_name','title','url','access','content_type',
-      'playlist_ids','playlist_names','published_at','has_transcript','transcript_note',
+      'playlist_ids','playlist_names','channel_playlists','published_at','has_transcript','transcript_note',
       'has_schema_gap','missing_flags','tx_shard','tx_truncated','tx_chars','tx_full_chars'
     ];
     const lines = [];
