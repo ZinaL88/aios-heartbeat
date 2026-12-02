@@ -8,12 +8,13 @@
     "library_phone_4.json",
     "library_phone_5.json",
     "library_phone_6.json",
-    "library_phone_7.json"
+    "library_phone_7.json",
+    "library_phone_8.json"
   ],
-  "items": 20970,
-  "with_transcript": 11459,
+  "items": 21021,
+  "with_transcript": 14279,
   "access_policy": "public_only",
   "note": "Phone catalog: one row per video id (playlists merged); metadata + schema; full transcript via library HTTP API (collector disk), not Pages shards.",
-  "built_at_hkt": "2026-11-06 16:13 HKT",
-  "built_at_utc": "2026-11-06T08:13:00Z"
+  "built_at_hkt": "2026-12-02 17:40 HKT",
+  "built_at_utc": "2026-12-02T09:40:42Z"
 }
