@@ -1,8 +1,8 @@
 {
-  "built_at_hkt": "2026-12-02 09:07 HKT",
-  "built_at_utc": "2026-12-02T01:07:31Z",
+  "built_at_hkt": "2026-12-02 15:38 HKT",
+  "built_at_utc": "2026-12-02T07:38:34Z",
   "items": 26245,
-  "transcripts_indexed": 17952,
+  "transcripts_indexed": 17990,
   "schema_gaps": 25656,
   "channels": 128,
   "local_search_url": "./library-search.html",
@@ -110,7 +110,7 @@
       "channel_id": "PLKFtWHNRC24QO4lx-I3Ajsscg5eiibJ8-",
       "channel_name": "下班經濟學",
       "item_count": 778,
-      "transcript_count": 45,
+      "transcript_count": 46,
       "schema_gap_count": 778
     }
   ]
