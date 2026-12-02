@@ -1,9 +1,9 @@
 {
-  "built_at_hkt": "2026-12-01 00:29 HKT",
-  "built_at_utc": "2026-11-30T16:29:20Z",
+  "built_at_hkt": "2026-12-02 09:07 HKT",
+  "built_at_utc": "2026-12-02T01:07:31Z",
   "items": 26245,
-  "transcripts_indexed": 17691,
-  "schema_gaps": 25586,
+  "transcripts_indexed": 17952,
+  "schema_gaps": 25656,
   "channels": 128,
   "local_search_url": "./library-search.html",
   "how": "Phone/public search: ./library-search.html. Do not use localhost as a board CTA.",
@@ -73,7 +73,7 @@
     },
     {
       "channel_id": "kedaibiao",
-      "channel_name": "课代表立正",
+      "channel_name": "#11 课代表立正",
       "item_count": 853,
       "transcript_count": 846,
       "schema_gap_count": 853
@@ -110,7 +110,7 @@
       "channel_id": "PLKFtWHNRC24QO4lx-I3Ajsscg5eiibJ8-",
       "channel_name": "下班經濟學",
       "item_count": 778,
-      "transcript_count": 9,
+      "transcript_count": 45,
       "schema_gap_count": 778
     }
   ]
