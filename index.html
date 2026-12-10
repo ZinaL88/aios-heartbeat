@@ -279,16 +279,16 @@ a.act-ref { color:var(--lime); }
 <header class="row">
   <div>
     <h1>HEARTBEAT</h1>
-    <p class="mono" id="pingLine">ping 2026-12-10 22:38 HKT · now —</p>
+    <p class="mono" id="pingLine">ping 2026-12-10 22:58 HKT · now —</p>
     <p class="mono" id="syncLine">Sync pull: ok · push: skipped_dirty_or_diverged · publish: ok</p>
     <p class="mono">YouTube video captions/STT and inventory IDs, including inventoried Shorts. Community posts pending: unavailable. Other media have no separate backlog metric.</p>
-    <p class="mono" id="src">index · sandbox port · built 2026-12-10 22:38 HKT · v21</p>
+    <p class="mono" id="src">index · sandbox port · built 2026-12-10 22:58 HKT · v21</p>
     <p class="mono" style="margin:6px 0 0"><a class="lib-link" href="library.html?v=23" style="color:var(--lime);text-decoration:none;font-weight:600">Library</a>
       <span style="color:var(--muted)"> · search transcripts &amp; check schema fields · </span><a class="lib-link" href="machines.html" style="color:var(--lime);text-decoration:none;font-weight:600">Machines &amp; terminal</a><span style="color:var(--muted)"> · </span><a class="lib-link" href="map.html" style="color:var(--lime);text-decoration:none;font-weight:600">Island map (snapshot)</a></p>
   </div>
   <div class="pills" id="livePills">
     <span class="pill on" id="pillPing"><span class="dot"></span>PING —</span>
-    <span class="pill warn" id="pillStt"><span class="dot"></span>STT Stale</span>
+    <span class="pill warn" id="pillStt"><span class="dot"></span>STT Failed</span>
     <span class="pill warn" id="pillCap"><span class="dot"></span>Captions Failed</span>
   </div>
 </header>
@@ -303,8 +303,8 @@ a.act-ref { color:var(--lime); }
 </section>
 
 <section class="now">
-  <div><span class="label">now</span> <span class="body" id="nowBody">STT Stale · alive, no recent update · captions Failed · restart deferred</span></div>
-  <span class="mono" id="nowTs">2026-12-10 22:38 HKT</span>
+  <div><span class="label">now</span> <span class="body" id="nowBody">STT Failed · restart deferred · captions Failed · restart deferred</span></div>
+  <span class="mono" id="nowTs">2026-12-10 22:58 HKT</span>
 </section>
 
 <section class="card" id="opsCard">
@@ -360,10 +360,10 @@ a.act-ref { color:var(--lime); }
 
 
 <section class="metrics" id="metrics">
-  <div class="metric"><div class="k">Transcripts on disk</div><div class="v" id="mStt">16528</div><div class="s" id="mSttSub">16528 on disk · 7388 pending in worker scope · 7388 pending total (folder sum · 6604 unique video IDs · 0 fresh in worker scope) · Stale</div></div>
+  <div class="metric"><div class="k">Transcripts on disk</div><div class="v" id="mStt">16528</div><div class="s" id="mSttSub">16528 on disk · 7388 pending in worker scope · 7388 pending total (folder sum · 6604 unique video IDs · 0 fresh in worker scope) · Failed</div></div>
   <div class="metric"><div class="k">Captions done</div><div class="v" id="mCap">18517</div><div class="s" id="mCapSub">18517 done · None left in worker scope · 2678 left total (folder sum · 2321 unique video IDs · 0 fresh in worker scope) · Failed</div></div>
-  <div class="metric" id="mRamCard"><div class="k">RAM free</div><div class="v" id="mRam">5.0G</div><div class="s" id="mRamSub">of 15.6G</div></div>
-  <div class="metric"><div class="k">Ping</div><div class="v" id="mPing">—</div><div class="s" id="mPingSub">2026-12-10 22:38 HKT</div></div>
+  <div class="metric" id="mRamCard"><div class="k">RAM free</div><div class="v" id="mRam">8.9G</div><div class="s" id="mRamSub">of 15.6G</div></div>
+  <div class="metric"><div class="k">Ping</div><div class="v" id="mPing">—</div><div class="s" id="mPingSub">2026-12-10 22:58 HKT</div></div>
 </section>
 
 <section class="grid2">
@@ -376,35 +376,35 @@ a.act-ref { color:var(--lime); }
       <p class="mono" id="capEta">ETA unavailable · worker failed</p>
     </div>
     <div class="work-block">
-      <div class="row"><span class="mono"><span class="pill warn" id="sttStatePill"><span class="dot"></span><span id="sttState">Stale · alive, no recent update</span></span> STT</span></div>
+      <div class="row"><span class="mono"><span class="pill warn" id="sttStatePill"><span class="dot"></span><span id="sttState">Failed · restart deferred</span></span> STT</span></div>
       <p class="ch" id="sttCh">Caught up</p>
       <div class="row"><span class="big" id="sttNum">16528</span><span class="mono" id="sttFile">16528 on disk · 7388 pending in worker scope · 7388 pending total (folder sum · 6604 unique video IDs · 0 fresh in worker scope)</span></div>
-      <p class="mono" id="sttEta">still running · ETA slipped 2026-12-04 19:35 HKT</p>
-      <p class="mono" id="sttDisk">16528 transcripts on disk · RAM 5.0 of 15.6G · load 1.68</p>
+      <p class="mono" id="sttEta">ETA unavailable · worker failed</p>
+      <p class="mono" id="sttDisk">16528 transcripts on disk · RAM 8.9 of 15.6G · load 2.13</p>
     </div>
   </div>
 
   <div class="card">
     <p class="hlabel">BOX · HEARTBEAT</p>
     <ul class="kv" id="boxKv">
-      <li><span>RAM free</span><span id="boxRam">5.0 of 15.6G</span></li>
-      <li><span>Load</span><span id="boxLoad">1.68</span></li>
+      <li><span>RAM free</span><span id="boxRam">8.9 of 15.6G</span></li>
+      <li><span>Load</span><span id="boxLoad">2.13</span></li>
       <li><span>Disk</span><span id="boxDisk">86G</span></li>
       <li><span>Tmp</span><span id="boxTmp">9.2M</span></li>
-      <li><span>Cookies</span><span id="boxCookies">stale · 154.4h</span></li>
-      <li><span>Next ping</span><span id="boxCron">2026-12-10 22:40 HKT</span></li>
-      <li><span>Jobs</span><span id="boxJobs">captions eligible now (5.0G≥1.2); Whisper blocked until 6.0G</span></li>
+      <li><span>Cookies</span><span id="boxCookies">stale · 154.7h</span></li>
+      <li><span>Next ping</span><span id="boxCron">2026-12-10 23:00 HKT</span></li>
+      <li><span>Jobs</span><span id="boxJobs">eligible — captions + Whisper this tick if still dead</span></li>
       <li><span>RAM gate</span><span id="boxGate">6.0G</span></li>
     </ul>
     <div class="pills" style="margin-top:10px" id="boxPills">
-      <span class="pill warn" id="boxPillStt"><span class="dot"></span>STT Stale</span>
+      <span class="pill warn" id="boxPillStt"><span class="dot"></span>STT Failed</span>
       <span class="pill warn" id="boxPillCap"><span class="dot"></span>Captions Failed</span>
       <span class="pill warn" id="boxPillChrome"><span class="dot"></span>chrome_heavy blocked</span>
     </div>
     <p class="hlabel" style="margin-top:14px">RAM TOP</p>
-    <ul id="ramTop"><li><span class="mono">2.12G</span> · node ×34</li><li><span class="mono">0.15G</span> · python3 ×6</li><li><span class="mono">0.13G</span> · Xvfb ×2</li><li><span class="mono">0.09G</span> · bash ×37</li><li><span class="mono">0.06G</span> · box-websockify. ×2</li><li><span class="mono">0.05G</span> · metavr ×1</li><li><span class="mono">0.05G</span> · npm exec metavr ×1</li><li><span class="mono">0.04G</span> · xfce4-panel ×2</li></ul>
+    <ul id="ramTop"><li><span class="mono">2.11G</span> · node ×34</li><li><span class="mono">0.13G</span> · Xvfb ×2</li><li><span class="mono">0.1G</span> · python3 ×4</li><li><span class="mono">0.08G</span> · bash ×35</li><li><span class="mono">0.06G</span> · box-websockify. ×2</li><li><span class="mono">0.05G</span> · metavr ×1</li><li><span class="mono">0.05G</span> · npm exec metavr ×1</li><li><span class="mono">0.04G</span> · xfce4-panel ×2</li></ul>
     <p class="hlabel" style="margin-top:14px">REBOOST LOG</p>
-    <ul id="reboostLog"><li class="mono">2026-12-10T14:38:11Z reboost captions supervised channel PL8dPuuaLjXtMBsfP-lP28IFvfkISqJofM</li><li class="mono">Z starting &lt;path&gt; &lt;path&gt; --channel-id PLKhdFdaREj54QhbAs412Ckjv13gvLn2YO --access public --limit 9999 --mode captions --language auto --sleep-min 4 --sleep-max 8 --inventory &lt;path&gt;</li><li class="mono">2026-12-10T14:38:12Z reboost captions supervised channel PLKhdFdaREj54QhbAs412Ckjv13gvLn2YO</li><li class="mono">backfill-captions.log: }</li><li class="mono">&quot;blocked_unlabelled&quot;: 147,</li><li class="mono">&quot;already_done&quot;: 12,</li><li class="mono">&quot;dry_run&quot;: false</li><li class="mono">}</li><li><span class="mono">reboost.log</span> ode captions --language auto --sleep-min 4 --sleep-max 8 --inventory &lt;path&gt;</li><li><span class="mono">reboost.log</span> 2026-12-10T14:38:10Z reboost captions supervised channel PLbVaWSxd4rLIMOvbRUWJVu9iTPrd0DTlV</li></ul>
+    <ul id="reboostLog"><li class="mono">2026-12-10T14:58:08Z audio_prefetch pick empty</li><li class="mono">2026-12-10T14:58:08Z skip stt — no channel</li><li class="mono">backfill-captions.log: }</li><li class="mono">&quot;blocked_unlabelled&quot;: 119,</li><li class="mono">&quot;already_done&quot;: 35,</li><li class="mono">&quot;dry_run&quot;: false</li><li class="mono">}</li></ul>
     <p class="hlabel" style="margin-top:14px">SAFE NEXT</p>
     <ul id="safeNext"><li>plan-b: captions worker (cpu_light, RAM&gt;=1.2G) parallel to one Whisper (ram_heavy, RAM&gt;=6G)</li><li>plan-c: multi-adapter spine — YouTube / X / LinkedIn / HN / manual share on the same SourceAsset contract (see systems/insight-intake-adapter-poc.md)</li></ul>
   </div>
