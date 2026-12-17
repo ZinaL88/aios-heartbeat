@@ -1,5 +1,5 @@
 {
-  "written_at_hkt": "2026-12-17 21:28 HKT",
+  "written_at_hkt": "2026-12-17 21:30 HKT",
   "queue": [
     {
       "name": "Lenny's Podcast",
@@ -347,7 +347,7 @@
       "captions_done": 1768,
       "captions_left": 0,
       "stt_done": 1485,
-      "stt_left": 637,
+      "stt_left": 630,
       "videos_total": 3002,
       "status": "waiting_stt",
       "label": "Waiting STT"
@@ -487,7 +487,7 @@
       "captions_done": 523,
       "captions_left": 0,
       "stt_done": 46,
-      "stt_left": 507,
+      "stt_left": 494,
       "videos_total": 778,
       "status": "waiting_stt",
       "label": "Waiting STT"
@@ -2506,21 +2506,6 @@
       "skip": false
     },
     {
-      "last_artifact_mtime": "2026-12-10T15:27:52Z",
-      "id": "PLbVaWSxd4rLK7Oua4f9PYH8yNggDpaiSJ",
-      "title": "理財",
-      "kind": "playlist",
-      "videos_total": 3002,
-      "videos_source": "inventory",
-      "captions_done": 1768,
-      "captions_left": 0,
-      "stt_done": 1485,
-      "stt_left": 637,
-      "status": "waiting_stt",
-      "label": "Waiting STT",
-      "skip": false
-    },
-    {
       "last_artifact_mtime": null,
       "id": "PLbVaWSxd4rLK-5XxqWjpetKxUCiLOdhDE",
       "title": "理財 Strategy",
@@ -2536,6 +2521,21 @@
       "skip": false
     },
     {
+      "last_artifact_mtime": "2026-12-10T15:27:52Z",
+      "id": "PLbVaWSxd4rLK7Oua4f9PYH8yNggDpaiSJ",
+      "title": "理財",
+      "kind": "playlist",
+      "videos_total": 3002,
+      "videos_source": "inventory",
+      "captions_done": 1768,
+      "captions_left": 0,
+      "stt_done": 1485,
+      "stt_left": 630,
+      "status": "waiting_stt",
+      "label": "Waiting STT",
+      "skip": false
+    },
+    {
       "last_artifact_mtime": "2026-12-10T15:30:30Z",
       "id": "PLKFtWHNRC24QO4lx-I3Ajsscg5eiibJ8-",
       "title": "下班經濟學",
@@ -2545,7 +2545,7 @@
       "captions_done": 523,
       "captions_left": 0,
       "stt_done": 46,
-      "stt_left": 507,
+      "stt_left": 494,
       "status": "waiting_stt",
       "label": "Waiting STT",
       "skip": false
