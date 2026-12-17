@@ -1,9 +1,9 @@
 {
-  "built_at_hkt": "2026-12-17 16:38 HKT",
-  "built_at_utc": "2026-12-17T08:38:10Z",
-  "items": 26249,
-  "transcripts_indexed": 17991,
-  "schema_gaps": 25656,
+  "built_at_hkt": "2026-12-17 20:00 HKT",
+  "built_at_utc": "2026-12-17T12:00:13Z",
+  "items": 26255,
+  "transcripts_indexed": 17997,
+  "schema_gaps": 25662,
   "channels": 129,
   "local_search_url": "./library-search.html",
   "how": "Phone/public search: ./library-search.html. Do not use localhost as a board CTA.",
@@ -88,16 +88,16 @@
     {
       "channel_id": "UCJAPsTtcJJWGk8e-_CJL8TQ",
       "channel_name": "一个狠人",
-      "item_count": 809,
-      "transcript_count": 727,
-      "schema_gap_count": 809
+      "item_count": 812,
+      "transcript_count": 730,
+      "schema_gap_count": 812
     },
     {
       "channel_id": "henren778",
       "channel_name": "一个狠人",
-      "item_count": 809,
-      "transcript_count": 727,
-      "schema_gap_count": 809
+      "item_count": 812,
+      "transcript_count": 730,
+      "schema_gap_count": 812
     },
     {
       "channel_id": "UCAxQ8sjHgjXh26la7jEBw3w",
