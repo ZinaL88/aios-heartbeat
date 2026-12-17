@@ -1271,7 +1271,7 @@
       "captions_done": 782,
       "captions_left": 0,
       "stt_done": 264,
-      "stt_left": 430,
+      "stt_left": 424,
       "videos_total": 918,
       "status": "waiting_stt",
       "label": "Waiting STT"
@@ -2566,21 +2566,6 @@
       "skip": false
     },
     {
-      "last_artifact_mtime": "2026-12-10T15:27:51Z",
-      "id": "PLbVaWSxd4rLIC9oU22ruUhhANvWlpVmrD",
-      "title": "Product Management",
-      "kind": "playlist",
-      "videos_total": 918,
-      "videos_source": "inventory",
-      "captions_done": 782,
-      "captions_left": 0,
-      "stt_done": 264,
-      "stt_left": 430,
-      "status": "waiting_stt",
-      "label": "Waiting STT",
-      "skip": false
-    },
-    {
       "last_artifact_mtime": null,
       "id": "PLbVaWSxd4rLLJnBo3DlKc5gvY0KscUIM8",
       "title": "Claude ChatGPT",
@@ -2590,6 +2575,21 @@
       "captions_done": 0,
       "captions_left": 0,
       "stt_done": 0,
+      "stt_left": 424,
+      "status": "waiting_stt",
+      "label": "Waiting STT",
+      "skip": false
+    },
+    {
+      "last_artifact_mtime": "2026-12-10T15:27:51Z",
+      "id": "PLbVaWSxd4rLIC9oU22ruUhhANvWlpVmrD",
+      "title": "Product Management",
+      "kind": "playlist",
+      "videos_total": 918,
+      "videos_source": "inventory",
+      "captions_done": 782,
+      "captions_left": 0,
+      "stt_done": 264,
       "stt_left": 424,
       "status": "waiting_stt",
       "label": "Waiting STT",
