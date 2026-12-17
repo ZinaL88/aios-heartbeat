@@ -1,5 +1,5 @@
 {
-  "written_at_hkt": "2026-12-17 20:06 HKT",
+  "written_at_hkt": "2026-12-17 20:08 HKT",
   "queue": [
     {
       "name": "Lenny's Podcast",
@@ -347,7 +347,7 @@
       "captions_done": 1768,
       "captions_left": 0,
       "stt_done": 1485,
-      "stt_left": 980,
+      "stt_left": 970,
       "videos_total": 3002,
       "status": "waiting_stt",
       "label": "Waiting STT"
@@ -487,7 +487,7 @@
       "captions_done": 523,
       "captions_left": 0,
       "stt_done": 46,
-      "stt_left": 611,
+      "stt_left": 600,
       "videos_total": 778,
       "status": "waiting_stt",
       "label": "Waiting STT"
@@ -2500,7 +2500,7 @@
       "captions_done": 1768,
       "captions_left": 0,
       "stt_done": 1485,
-      "stt_left": 980,
+      "stt_left": 970,
       "status": "waiting_stt",
       "label": "Waiting STT",
       "skip": false
@@ -2545,7 +2545,7 @@
       "captions_done": 523,
       "captions_left": 0,
       "stt_done": 46,
-      "stt_left": 611,
+      "stt_left": 600,
       "status": "waiting_stt",
       "label": "Waiting STT",
       "skip": false
