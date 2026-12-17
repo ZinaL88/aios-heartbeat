@@ -1,5 +1,5 @@
 {
-  "written_at_hkt": "2026-12-17 19:32 HKT",
+  "written_at_hkt": "2026-12-17 19:34 HKT",
   "queue": [
     {
       "name": "Lenny's Podcast",
@@ -487,7 +487,7 @@
       "captions_done": 523,
       "captions_left": 0,
       "stt_done": 46,
-      "stt_left": 639,
+      "stt_left": 618,
       "videos_total": 778,
       "status": "waiting_stt",
       "label": "Waiting STT"
@@ -2521,21 +2521,6 @@
       "skip": false
     },
     {
-      "last_artifact_mtime": "2026-12-10T15:30:30Z",
-      "id": "PLKFtWHNRC24QO4lx-I3Ajsscg5eiibJ8-",
-      "title": "下班經濟學",
-      "kind": "playlist",
-      "videos_total": 778,
-      "videos_source": "inventory",
-      "captions_done": 523,
-      "captions_left": 0,
-      "stt_done": 46,
-      "stt_left": 639,
-      "status": "waiting_stt",
-      "label": "Waiting STT",
-      "skip": false
-    },
-    {
       "last_artifact_mtime": null,
       "id": "PLbVaWSxd4rLK-5XxqWjpetKxUCiLOdhDE",
       "title": "理財 Strategy",
@@ -2546,6 +2531,21 @@
       "captions_left": 0,
       "stt_done": 0,
       "stt_left": 632,
+      "status": "waiting_stt",
+      "label": "Waiting STT",
+      "skip": false
+    },
+    {
+      "last_artifact_mtime": "2026-12-10T15:30:30Z",
+      "id": "PLKFtWHNRC24QO4lx-I3Ajsscg5eiibJ8-",
+      "title": "下班經濟學",
+      "kind": "playlist",
+      "videos_total": 778,
+      "videos_source": "inventory",
+      "captions_done": 523,
+      "captions_left": 0,
+      "stt_done": 46,
+      "stt_left": 618,
       "status": "waiting_stt",
       "label": "Waiting STT",
       "skip": false
