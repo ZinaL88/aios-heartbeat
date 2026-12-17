@@ -1,5 +1,5 @@
 {
-  "written_at_hkt": "2026-12-17 20:47 HKT",
+  "written_at_hkt": "2026-12-17 20:49 HKT",
   "queue": [
     {
       "name": "Lenny's Podcast",
@@ -487,7 +487,7 @@
       "captions_done": 523,
       "captions_left": 0,
       "stt_done": 46,
-      "stt_left": 565,
+      "stt_left": 550,
       "videos_total": 778,
       "status": "waiting_stt",
       "label": "Waiting STT"
@@ -2545,7 +2545,7 @@
       "captions_done": 523,
       "captions_left": 0,
       "stt_done": 46,
-      "stt_left": 565,
+      "stt_left": 550,
       "status": "waiting_stt",
       "label": "Waiting STT",
       "skip": false
