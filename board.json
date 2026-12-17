@@ -1,5 +1,5 @@
 {
-  "written_at_hkt": "2026-12-17 19:30 HKT",
+  "written_at_hkt": "2026-12-17 19:32 HKT",
   "queue": [
     {
       "name": "Lenny's Podcast",
@@ -347,7 +347,7 @@
       "captions_done": 1768,
       "captions_left": 0,
       "stt_done": 1485,
-      "stt_left": 1194,
+      "stt_left": 1185,
       "videos_total": 3002,
       "status": "waiting_stt",
       "label": "Waiting STT"
@@ -487,7 +487,7 @@
       "captions_done": 523,
       "captions_left": 0,
       "stt_done": 46,
-      "stt_left": 648,
+      "stt_left": 639,
       "videos_total": 778,
       "status": "waiting_stt",
       "label": "Waiting STT"
@@ -2485,7 +2485,7 @@
       "captions_done": 1768,
       "captions_left": 0,
       "stt_done": 1485,
-      "stt_left": 1194,
+      "stt_left": 1185,
       "status": "waiting_stt",
       "label": "Waiting STT",
       "skip": false
@@ -2506,21 +2506,6 @@
       "skip": false
     },
     {
-      "last_artifact_mtime": "2026-12-10T15:30:30Z",
-      "id": "PLKFtWHNRC24QO4lx-I3Ajsscg5eiibJ8-",
-      "title": "下班經濟學",
-      "kind": "playlist",
-      "videos_total": 778,
-      "videos_source": "inventory",
-      "captions_done": 523,
-      "captions_left": 0,
-      "stt_done": 46,
-      "stt_left": 648,
-      "status": "waiting_stt",
-      "label": "Waiting STT",
-      "skip": false
-    },
-    {
       "last_artifact_mtime": null,
       "id": "PLbVaWSxd4rLJwbkDuCRY8lypvThTxp2Vq",
       "title": "Trend",
@@ -2531,6 +2516,21 @@
       "captions_left": 0,
       "stt_done": 0,
       "stt_left": 644,
+      "status": "waiting_stt",
+      "label": "Waiting STT",
+      "skip": false
+    },
+    {
+      "last_artifact_mtime": "2026-12-10T15:30:30Z",
+      "id": "PLKFtWHNRC24QO4lx-I3Ajsscg5eiibJ8-",
+      "title": "下班經濟學",
+      "kind": "playlist",
+      "videos_total": 778,
+      "videos_source": "inventory",
+      "captions_done": 523,
+      "captions_left": 0,
+      "stt_done": 46,
+      "stt_left": 639,
       "status": "waiting_stt",
       "label": "Waiting STT",
       "skip": false
