@@ -1,10 +1,12 @@
 {
-  "api_base": "",
-  "status": "down",
-  "reason": "localhost.run not connected",
-  "last_url": "",
+  "api_base": "https://ad8f724b0899ef.app.lhr.life",
+  "status": "up",
+  "reason": "localhost.run connected (DoH IP; intake-only)",
+  "last_url": "https://ad8f724b0899ef.app.lhr.life",
   "updated_at_hkt": "2026-12-17 22:47 HKT",
-  "services": [],
+  "services": [
+    "intake-share"
+  ],
   "intake_only": true,
   "tunnel": "localhost.run",
   "note": "Narrow intake only \u2014 not library, not full ops_server :8788"
