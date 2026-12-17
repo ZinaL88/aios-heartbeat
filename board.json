@@ -1,5 +1,5 @@
 {
-  "written_at_hkt": "2026-12-18 00:49 HKT",
+  "written_at_hkt": "2026-12-18 00:51 HKT",
   "queue": [
     {
       "name": "Lenny's Podcast",
@@ -347,7 +347,7 @@
       "captions_done": 1768,
       "captions_left": 0,
       "stt_done": 1485,
-      "stt_left": 155,
+      "stt_left": 135,
       "videos_total": 3002,
       "status": "waiting_stt",
       "label": "Waiting STT"
@@ -2656,21 +2656,6 @@
       "skip": false
     },
     {
-      "last_artifact_mtime": "2026-12-10T15:27:52Z",
-      "id": "PLbVaWSxd4rLK7Oua4f9PYH8yNggDpaiSJ",
-      "title": "理財",
-      "kind": "playlist",
-      "videos_total": 3002,
-      "videos_source": "inventory",
-      "captions_done": 1768,
-      "captions_left": 0,
-      "stt_done": 1485,
-      "stt_left": 155,
-      "status": "waiting_stt",
-      "label": "Waiting STT",
-      "skip": false
-    },
-    {
       "last_artifact_mtime": null,
       "id": "PLbVaWSxd4rLKh4dlVL_ED5qhKAoInzPcl",
       "title": "Blockchain",
@@ -2711,6 +2696,21 @@
       "captions_left": 0,
       "stt_done": 144,
       "stt_left": 140,
+      "status": "waiting_stt",
+      "label": "Waiting STT",
+      "skip": false
+    },
+    {
+      "last_artifact_mtime": "2026-12-10T15:27:52Z",
+      "id": "PLbVaWSxd4rLK7Oua4f9PYH8yNggDpaiSJ",
+      "title": "理財",
+      "kind": "playlist",
+      "videos_total": 3002,
+      "videos_source": "inventory",
+      "captions_done": 1768,
+      "captions_left": 0,
+      "stt_done": 1485,
+      "stt_left": 135,
       "status": "waiting_stt",
       "label": "Waiting STT",
       "skip": false
