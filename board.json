@@ -1,5 +1,5 @@
 {
-  "written_at_hkt": "2026-12-19 07:42 HKT",
+  "written_at_hkt": "2026-12-19 07:44 HKT",
   "queue": [
     {
       "name": "Lenny's Podcast",
@@ -487,7 +487,7 @@
       "captions_done": 523,
       "captions_left": 0,
       "stt_done": 46,
-      "stt_left": 433,
+      "stt_left": 424,
       "videos_total": 778,
       "status": "waiting_stt",
       "label": "Waiting STT"
@@ -2566,21 +2566,6 @@
       "skip": false
     },
     {
-      "last_artifact_mtime": "2026-12-10T15:30:30Z",
-      "id": "PLKFtWHNRC24QO4lx-I3Ajsscg5eiibJ8-",
-      "title": "下班經濟學",
-      "kind": "playlist",
-      "videos_total": 778,
-      "videos_source": "inventory",
-      "captions_done": 523,
-      "captions_left": 0,
-      "stt_done": 46,
-      "stt_left": 433,
-      "status": "waiting_stt",
-      "label": "Waiting STT",
-      "skip": false
-    },
-    {
       "last_artifact_mtime": null,
       "id": "PLbVaWSxd4rLLJnBo3DlKc5gvY0KscUIM8",
       "title": "Claude ChatGPT",
@@ -2590,6 +2575,21 @@
       "captions_done": 0,
       "captions_left": 0,
       "stt_done": 0,
+      "stt_left": 424,
+      "status": "waiting_stt",
+      "label": "Waiting STT",
+      "skip": false
+    },
+    {
+      "last_artifact_mtime": "2026-12-10T15:30:30Z",
+      "id": "PLKFtWHNRC24QO4lx-I3Ajsscg5eiibJ8-",
+      "title": "下班經濟學",
+      "kind": "playlist",
+      "videos_total": 778,
+      "videos_source": "inventory",
+      "captions_done": 523,
+      "captions_left": 0,
+      "stt_done": 46,
       "stt_left": 424,
       "status": "waiting_stt",
       "label": "Waiting STT",
