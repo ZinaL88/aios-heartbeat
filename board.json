@@ -1,5 +1,5 @@
 {
-  "written_at_hkt": "2026-12-19 13:17 HKT",
+  "written_at_hkt": "2026-12-19 13:19 HKT",
   "queue": [
     {
       "name": "Lenny's Podcast",
@@ -487,7 +487,7 @@
       "captions_done": 523,
       "captions_left": 0,
       "stt_done": 46,
-      "stt_left": 174,
+      "stt_left": 153,
       "videos_total": 778,
       "status": "waiting_stt",
       "label": "Waiting STT"
@@ -2626,21 +2626,6 @@
       "skip": false
     },
     {
-      "last_artifact_mtime": "2026-12-10T15:30:30Z",
-      "id": "PLKFtWHNRC24QO4lx-I3Ajsscg5eiibJ8-",
-      "title": "下班經濟學",
-      "kind": "playlist",
-      "videos_total": 778,
-      "videos_source": "inventory",
-      "captions_done": 523,
-      "captions_left": 0,
-      "stt_done": 46,
-      "stt_left": 174,
-      "status": "waiting_stt",
-      "label": "Waiting STT",
-      "skip": false
-    },
-    {
       "last_artifact_mtime": "2026-12-10T15:30:27Z",
       "id": "PLbVaWSxd4rLJjHRT7HNdxoVyzgvAqanTw",
       "title": "Data Science",
@@ -2681,6 +2666,21 @@
       "captions_left": 0,
       "stt_done": 0,
       "stt_left": 154,
+      "status": "waiting_stt",
+      "label": "Waiting STT",
+      "skip": false
+    },
+    {
+      "last_artifact_mtime": "2026-12-10T15:30:30Z",
+      "id": "PLKFtWHNRC24QO4lx-I3Ajsscg5eiibJ8-",
+      "title": "下班經濟學",
+      "kind": "playlist",
+      "videos_total": 778,
+      "videos_source": "inventory",
+      "captions_done": 523,
+      "captions_left": 0,
+      "stt_done": 46,
+      "stt_left": 153,
       "status": "waiting_stt",
       "label": "Waiting STT",
       "skip": false
