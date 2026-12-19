@@ -1,5 +1,5 @@
 {
-  "written_at_hkt": "2026-12-19 18:55 HKT",
+  "written_at_hkt": "2026-12-19 18:57 HKT",
   "queue": [
     {
       "name": "Lenny's Podcast",
@@ -487,7 +487,7 @@
       "captions_done": 523,
       "captions_left": 0,
       "stt_done": 46,
-      "stt_left": 2,
+      "stt_left": 732,
       "videos_total": 778,
       "status": "waiting_stt",
       "label": "Waiting STT"
@@ -1509,7 +1509,7 @@
       "captions_done": 509,
       "captions_left": 0,
       "stt_done": 226,
-      "stt_left": 390,
+      "stt_left": 372,
       "videos_total": 616,
       "status": "waiting_stt",
       "label": "Waiting STT"
@@ -2506,6 +2506,21 @@
       "skip": false
     },
     {
+      "last_artifact_mtime": "2026-12-10T15:30:30Z",
+      "id": "PLKFtWHNRC24QO4lx-I3Ajsscg5eiibJ8-",
+      "title": "下班經濟學",
+      "kind": "playlist",
+      "videos_total": 778,
+      "videos_source": "inventory",
+      "captions_done": 523,
+      "captions_left": 0,
+      "stt_done": 46,
+      "stt_left": 732,
+      "status": "waiting_stt",
+      "label": "Waiting STT",
+      "skip": false
+    },
+    {
       "last_artifact_mtime": "2026-12-10T15:27:51Z",
       "id": "PLbVaWSxd4rLIC9oU22ruUhhANvWlpVmrD",
       "title": "Product Management",
@@ -2590,7 +2605,7 @@
       "captions_done": 509,
       "captions_left": 0,
       "stt_done": 226,
-      "stt_left": 390,
+      "stt_left": 372,
       "status": "waiting_stt",
       "label": "Waiting STT",
       "skip": false
@@ -3265,21 +3280,6 @@
       "captions_done": 11,
       "captions_left": 0,
       "stt_done": 11,
-      "stt_left": 2,
-      "status": "waiting_stt",
-      "label": "Waiting STT",
-      "skip": false
-    },
-    {
-      "last_artifact_mtime": "2026-12-10T15:30:30Z",
-      "id": "PLKFtWHNRC24QO4lx-I3Ajsscg5eiibJ8-",
-      "title": "下班經濟學",
-      "kind": "playlist",
-      "videos_total": 778,
-      "videos_source": "inventory",
-      "captions_done": 523,
-      "captions_left": 0,
-      "stt_done": 46,
       "stt_left": 2,
       "status": "waiting_stt",
       "label": "Waiting STT",
