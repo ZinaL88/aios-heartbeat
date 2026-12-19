@@ -1,5 +1,5 @@
 {
-  "written_at_hkt": "2026-12-19 18:46 HKT",
+  "written_at_hkt": "2026-12-19 18:49 HKT",
   "queue": [
     {
       "name": "Lenny's Podcast",
@@ -487,7 +487,7 @@
       "captions_done": 523,
       "captions_left": 0,
       "stt_done": 46,
-      "stt_left": 89,
+      "stt_left": 69,
       "videos_total": 778,
       "status": "waiting_stt",
       "label": "Waiting STT"
@@ -2791,21 +2791,6 @@
       "skip": false
     },
     {
-      "last_artifact_mtime": "2026-12-10T15:30:30Z",
-      "id": "PLKFtWHNRC24QO4lx-I3Ajsscg5eiibJ8-",
-      "title": "下班經濟學",
-      "kind": "playlist",
-      "videos_total": 778,
-      "videos_source": "inventory",
-      "captions_done": 523,
-      "captions_left": 0,
-      "stt_done": 46,
-      "stt_left": 89,
-      "status": "waiting_stt",
-      "label": "Waiting STT",
-      "skip": false
-    },
-    {
       "last_artifact_mtime": "2026-12-17T11:59:31Z",
       "id": "UCJAPsTtcJJWGk8e-_CJL8TQ",
       "title": "一个狠人",
@@ -2816,6 +2801,21 @@
       "captions_left": 0,
       "stt_done": 731,
       "stt_left": 81,
+      "status": "waiting_stt",
+      "label": "Waiting STT",
+      "skip": false
+    },
+    {
+      "last_artifact_mtime": "2026-12-10T15:30:30Z",
+      "id": "PLKFtWHNRC24QO4lx-I3Ajsscg5eiibJ8-",
+      "title": "下班經濟學",
+      "kind": "playlist",
+      "videos_total": 778,
+      "videos_source": "inventory",
+      "captions_done": 523,
+      "captions_left": 0,
+      "stt_done": 46,
+      "stt_left": 69,
       "status": "waiting_stt",
       "label": "Waiting STT",
       "skip": false
