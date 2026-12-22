@@ -1,5 +1,5 @@
 {
-  "written_at_hkt": "2026-12-22 12:13 HKT",
+  "written_at_hkt": "2026-12-22 12:15 HKT",
   "queue": [
     {
       "name": "Lenny's Podcast",
@@ -1537,7 +1537,7 @@
       "captions_done": 465,
       "captions_left": 218,
       "stt_done": 465,
-      "stt_left": 181,
+      "stt_left": 161,
       "videos_total": 899,
       "status": "waiting_captions",
       "label": "Waiting captions"
@@ -2011,21 +2011,6 @@
       "skip": false
     },
     {
-      "last_artifact_mtime": "2026-12-20T10:21:19Z",
-      "id": "PLbVaWSxd4rLLR2CPVFrIjuymHaCKc_Hql",
-      "title": "Career growth",
-      "kind": "playlist",
-      "videos_total": 899,
-      "videos_source": "inventory",
-      "captions_done": 465,
-      "captions_left": 218,
-      "stt_done": 465,
-      "stt_left": 181,
-      "status": "waiting_captions",
-      "label": "Waiting captions",
-      "skip": false
-    },
-    {
       "last_artifact_mtime": "2026-12-20T10:21:17Z",
       "id": "PLpPcaNOpZRfmxg03WtHkhp4y7vJu6AH8n",
       "title": "斷捨離 簡單匠 Podcast",
@@ -2036,6 +2021,21 @@
       "captions_left": 371,
       "stt_done": 92,
       "stt_left": 25,
+      "status": "waiting_captions",
+      "label": "Waiting captions",
+      "skip": false
+    },
+    {
+      "last_artifact_mtime": "2026-12-20T10:21:19Z",
+      "id": "PLbVaWSxd4rLLR2CPVFrIjuymHaCKc_Hql",
+      "title": "Career growth",
+      "kind": "playlist",
+      "videos_total": 899,
+      "videos_source": "inventory",
+      "captions_done": 465,
+      "captions_left": 218,
+      "stt_done": 465,
+      "stt_left": 161,
       "status": "waiting_captions",
       "label": "Waiting captions",
       "skip": false
