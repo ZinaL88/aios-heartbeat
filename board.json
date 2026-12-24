@@ -1,5 +1,5 @@
 {
-  "written_at_hkt": "2026-12-24 17:28 HKT",
+  "written_at_hkt": "2026-12-24 17:30 HKT",
   "queue": [
     {
       "name": "Lenny's Podcast",
@@ -1453,7 +1453,7 @@
       "captions_done": 563,
       "captions_left": 15,
       "stt_done": 563,
-      "stt_left": 136,
+      "stt_left": 134,
       "videos_total": 716,
       "status": "waiting_captions",
       "label": "Waiting captions"
@@ -1467,7 +1467,7 @@
       "captions_done": 166,
       "captions_left": 0,
       "stt_done": 144,
-      "stt_left": 17,
+      "stt_left": 140,
       "videos_total": 284,
       "status": "waiting_stt",
       "label": "Waiting STT"
@@ -2095,7 +2095,7 @@
       "captions_done": 563,
       "captions_left": 15,
       "stt_done": 563,
-      "stt_left": 136,
+      "stt_left": 134,
       "status": "waiting_captions",
       "label": "Waiting captions",
       "skip": false
@@ -2686,6 +2686,21 @@
       "skip": false
     },
     {
+      "last_artifact_mtime": "2026-12-20T10:22:12Z",
+      "id": "PL30C54D951E8E1688",
+      "title": "Careers",
+      "kind": "playlist",
+      "videos_total": 284,
+      "videos_source": "inventory",
+      "captions_done": 166,
+      "captions_left": 0,
+      "stt_done": 144,
+      "stt_left": 140,
+      "status": "waiting_stt",
+      "label": "Waiting STT",
+      "skip": false
+    },
+    {
       "last_artifact_mtime": "2026-12-20T10:21:11Z",
       "id": "UCeTLfPD7thTMabtL7w87Aug",
       "title": "清流君",
@@ -3026,21 +3041,6 @@
       "captions_left": 0,
       "stt_done": 12,
       "stt_left": 18,
-      "status": "waiting_stt",
-      "label": "Waiting STT",
-      "skip": false
-    },
-    {
-      "last_artifact_mtime": "2026-12-20T10:22:12Z",
-      "id": "PL30C54D951E8E1688",
-      "title": "Careers",
-      "kind": "playlist",
-      "videos_total": 284,
-      "videos_source": "inventory",
-      "captions_done": 166,
-      "captions_left": 0,
-      "stt_done": 144,
-      "stt_left": 17,
       "status": "waiting_stt",
       "label": "Waiting STT",
       "skip": false
