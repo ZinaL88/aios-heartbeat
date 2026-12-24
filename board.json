@@ -1,5 +1,5 @@
 {
-  "written_at_hkt": "2026-12-24 17:14 HKT",
+  "written_at_hkt": "2026-12-24 17:16 HKT",
   "queue": [
     {
       "name": "Lenny's Podcast",
@@ -178,7 +178,7 @@
       "captions_done": 439,
       "captions_left": 0,
       "stt_done": 439,
-      "stt_left": 7,
+      "stt_left": 151,
       "videos_total": 590,
       "status": "waiting_stt",
       "label": "Waiting STT"
@@ -1467,7 +1467,7 @@
       "captions_done": 166,
       "captions_left": 0,
       "stt_done": 144,
-      "stt_left": 140,
+      "stt_left": 138,
       "videos_total": 284,
       "status": "waiting_stt",
       "label": "Waiting STT"
@@ -2671,6 +2671,21 @@
       "skip": false
     },
     {
+      "last_artifact_mtime": "2026-12-20T10:21:30Z",
+      "id": "UCaIIFXfdQUYf3OHPIFNDdrQ",
+      "title": "Alan",
+      "kind": "channel",
+      "videos_total": 590,
+      "videos_source": "inventory",
+      "captions_done": 439,
+      "captions_left": 0,
+      "stt_done": 439,
+      "stt_left": 151,
+      "status": "waiting_stt",
+      "label": "Waiting STT",
+      "skip": false
+    },
+    {
       "last_artifact_mtime": "2026-12-20T10:22:12Z",
       "id": "PL30C54D951E8E1688",
       "title": "Careers",
@@ -2680,7 +2695,7 @@
       "captions_done": 166,
       "captions_left": 0,
       "stt_done": 144,
-      "stt_left": 140,
+      "stt_left": 138,
       "status": "waiting_stt",
       "label": "Waiting STT",
       "skip": false
@@ -3131,21 +3146,6 @@
       "captions_left": 0,
       "stt_done": 20,
       "stt_left": 8,
-      "status": "waiting_stt",
-      "label": "Waiting STT",
-      "skip": false
-    },
-    {
-      "last_artifact_mtime": "2026-12-20T10:21:30Z",
-      "id": "UCaIIFXfdQUYf3OHPIFNDdrQ",
-      "title": "Alan",
-      "kind": "channel",
-      "videos_total": 590,
-      "videos_source": "inventory",
-      "captions_done": 439,
-      "captions_left": 0,
-      "stt_done": 439,
-      "stt_left": 7,
       "status": "waiting_stt",
       "label": "Waiting STT",
       "skip": false
