@@ -1,5 +1,5 @@
 {
-  "written_at_hkt": "2026-12-24 17:30 HKT",
+  "written_at_hkt": "2026-12-24 17:32 HKT",
   "queue": [
     {
       "name": "Lenny's Podcast",
@@ -1453,7 +1453,7 @@
       "captions_done": 563,
       "captions_left": 15,
       "stt_done": 563,
-      "stt_left": 134,
+      "stt_left": 115,
       "videos_total": 716,
       "status": "waiting_captions",
       "label": "Waiting captions"
@@ -2086,21 +2086,6 @@
       "skip": false
     },
     {
-      "last_artifact_mtime": "2026-12-20T10:20:59Z",
-      "id": "PLbVaWSxd4rLKoHJUjyY7J5RIBozNjP4d4",
-      "title": "Entrepreneur",
-      "kind": "playlist",
-      "videos_total": 716,
-      "videos_source": "inventory",
-      "captions_done": 563,
-      "captions_left": 15,
-      "stt_done": 563,
-      "stt_left": 134,
-      "status": "waiting_captions",
-      "label": "Waiting captions",
-      "skip": false
-    },
-    {
       "last_artifact_mtime": "2026-12-20T10:21:14Z",
       "id": "PL928yt6thY41xuYb7YbADDz1cs5bzb3qS",
       "title": "十分鐘心理學",
@@ -2111,6 +2096,21 @@
       "captions_left": 80,
       "stt_done": 12,
       "stt_left": 55,
+      "status": "waiting_captions",
+      "label": "Waiting captions",
+      "skip": false
+    },
+    {
+      "last_artifact_mtime": "2026-12-20T10:20:59Z",
+      "id": "PLbVaWSxd4rLKoHJUjyY7J5RIBozNjP4d4",
+      "title": "Entrepreneur",
+      "kind": "playlist",
+      "videos_total": 716,
+      "videos_source": "inventory",
+      "captions_done": 563,
+      "captions_left": 15,
+      "stt_done": 563,
+      "stt_left": 115,
       "status": "waiting_captions",
       "label": "Waiting captions",
       "skip": false
