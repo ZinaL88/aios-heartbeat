@@ -1,6 +1,6 @@
 {
   "schema": "aios-history/v1",
-  "latest": "2026-12-27T18:07:03Z",
+  "latest": "2026-12-27T18:09:03Z",
   "retention_days": 30,
   "checkpoints": [
     "2026-11-27.checkpoint.json",
