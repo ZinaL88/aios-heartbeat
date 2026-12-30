@@ -1,5 +1,5 @@
 {
-  "written_at_hkt": "2026-12-31 03:58 HKT",
+  "written_at_hkt": "2026-12-31 04:53 HKT",
   "queue": [
     {
       "name": "Lenny's Podcast",
@@ -136,11 +136,11 @@
       "channel_id": "UCAxQ8sjHgjXh26la7jEBw3w",
       "skip": false,
       "reason": "",
-      "captions_done": 245,
-      "captions_left": 62,
+      "captions_done": 613,
+      "captions_left": 159,
       "stt_done": 615,
       "stt_left": 130,
-      "videos_total": 347,
+      "videos_total": 935,
       "status": "waiting_captions",
       "label": "Waiting captions"
     },
@@ -2041,6 +2041,21 @@
       "skip": false
     },
     {
+      "last_artifact_mtime": "2026-12-20T10:21:36Z",
+      "id": "UCAxQ8sjHgjXh26la7jEBw3w",
+      "title": "mike1111",
+      "kind": "channel",
+      "videos_total": 935,
+      "videos_source": "inventory",
+      "captions_done": 613,
+      "captions_left": 159,
+      "stt_done": 615,
+      "stt_left": 130,
+      "status": "waiting_captions",
+      "label": "Waiting captions",
+      "skip": false
+    },
+    {
       "last_artifact_mtime": "2026-12-20T10:21:20Z",
       "id": "PLbVaWSxd4rLIxNgbh1c4G2BLFs22r2glE",
       "title": "Presentation, Public Speaking, Story Telling",
@@ -2066,21 +2081,6 @@
       "captions_left": 208,
       "stt_done": 60,
       "stt_left": 51,
-      "status": "waiting_captions",
-      "label": "Waiting captions",
-      "skip": false
-    },
-    {
-      "last_artifact_mtime": "2026-12-20T10:21:36Z",
-      "id": "UCAxQ8sjHgjXh26la7jEBw3w",
-      "title": "mike1111",
-      "kind": "channel",
-      "videos_total": 347,
-      "videos_source": "inventory",
-      "captions_done": 245,
-      "captions_left": 62,
-      "stt_done": 615,
-      "stt_left": 130,
       "status": "waiting_captions",
       "label": "Waiting captions",
       "skip": false

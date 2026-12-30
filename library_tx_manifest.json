@@ -567,13 +567,13 @@
     "library_tx_563.json",
     "library_tx_564.json"
   ],
-  "items": 14222,
+  "items": 14223,
   "missing_files": 65,
   "max_chars": 200000,
   "truncated_items": 2118,
   "target_shard_bytes": 1750000,
-  "avg_chars": 55923,
+  "avg_chars": 55920,
   "note": "Map videoId → full transcript text (string), or {text,chars,full_chars,truncated:true} when over max_chars. Lazy-loaded by library-search.html.",
-  "built_at_hkt": "2026-12-02 17:40 HKT",
-  "built_at_utc": "2026-12-02T09:40:41Z"
+  "built_at_hkt": "2026-12-31 04:52 HKT",
+  "built_at_utc": "2026-12-30T20:52:36Z"
 }
