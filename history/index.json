@@ -1,9 +1,8 @@
 {
   "schema": "aios-history/v1",
-  "latest": "2026-12-29T23:24:16Z",
+  "latest": "2026-12-30T00:23:09Z",
   "retention_days": 30,
   "checkpoints": [
-    "2026-11-29.checkpoint.json",
     "2026-11-30.checkpoint.json",
     "2026-12-01.checkpoint.json",
     "2026-12-02.checkpoint.json",
@@ -32,10 +31,10 @@
     "2026-12-26.checkpoint.json",
     "2026-12-27.checkpoint.json",
     "2026-12-28.checkpoint.json",
-    "2026-12-29.checkpoint.json"
+    "2026-12-29.checkpoint.json",
+    "2026-12-30.checkpoint.json"
   ],
   "event_files": [
-    "2026-11-29.events.jsonl",
     "2026-11-30.events.jsonl",
     "2026-12-01.events.jsonl",
     "2026-12-02.events.jsonl",
