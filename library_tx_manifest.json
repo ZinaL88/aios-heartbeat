@@ -574,6 +574,6 @@
   "target_shard_bytes": 1750000,
   "avg_chars": 55920,
   "note": "Map videoId → full transcript text (string), or {text,chars,full_chars,truncated:true} when over max_chars. Lazy-loaded by library-search.html.",
-  "built_at_hkt": "2026-12-31 04:52 HKT",
-  "built_at_utc": "2026-12-30T20:52:36Z"
+  "built_at_hkt": "2026-12-31 05:13 HKT",
+  "built_at_utc": "2026-12-30T21:13:19Z"
 }

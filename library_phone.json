@@ -15,6 +15,6 @@
   "with_transcript": 14280,
   "access_policy": "public_only",
   "note": "Phone catalog: one row per video id (playlists merged); metadata + schema; full transcript via library HTTP API (collector disk), not Pages shards.",
-  "built_at_hkt": "2026-12-31 04:52 HKT",
-  "built_at_utc": "2026-12-30T20:52:37Z"
+  "built_at_hkt": "2026-12-31 05:13 HKT",
+  "built_at_utc": "2026-12-30T21:13:19Z"
 }
