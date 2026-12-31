@@ -1,9 +1,9 @@
 {
-  "built_at_hkt": "2026-12-31 11:56 HKT",
-  "built_at_utc": "2026-12-31T03:56:00Z",
-  "items": 26255,
+  "built_at_hkt": "2026-12-31 18:58 HKT",
+  "built_at_utc": "2026-12-31T10:58:30Z",
+  "items": 26257,
   "transcripts_indexed": 17997,
-  "schema_gaps": 25662,
+  "schema_gaps": 25664,
   "channels": 129,
   "local_search_url": "./library-search.html",
   "how": "Phone/public search: ./library-search.html. Do not use localhost as a board CTA.",
@@ -102,9 +102,9 @@
     {
       "channel_id": "UCAxQ8sjHgjXh26la7jEBw3w",
       "channel_name": "Mike是麦克",
-      "item_count": 780,
+      "item_count": 782,
       "transcript_count": 611,
-      "schema_gap_count": 780
+      "schema_gap_count": 782
     },
     {
       "channel_id": "PLKFtWHNRC24QO4lx-I3Ajsscg5eiibJ8-",
