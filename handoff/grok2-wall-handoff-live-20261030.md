@@ -1,6 +1,6 @@
 # Grok2 wall handoff — LIVE (auto-refresh)
 
-Updated: **2026-11-04 15:15:00 HKT** · token-free box cron · no Grok wake
+Updated: **2026-12-31 18:30:00 HKT** · token-free box cron · no Grok wake
 
 > Static playbook (method + first-60-min): `/workspace/briefs/grok2-wall-handoff-20261030.md` ✅
 > This file is the **auto-updated snapshot** of open work + stamps. Prefer the static playbook for how to run Loop Engineering.
@@ -9,21 +9,16 @@ Updated: **2026-11-04 15:15:00 HKT** · token-free box cron · no Grok wake
 usage % not stamped this cycle (Grok1 stamps on natural wake only — no poll)
 
 ## Queue counts
-`{"fail": 298, "done": 48, "claimed": 15, "cancelled": 1, "queued": 1}` · open=16
+`{"done": 72, "fail": 11, "cancelled": 9}` · open=0
 
 ## Focus — handoff
 - (none open)
 
 ## Focus — Decider readiness
-- `claimed` `job-d3dd2996d38642bd` — Decider product B next gaps G4+G6+G8 (post G1+G2+G5 #6)
-- `claimed` `job-e849403a7517472b` — Decider: Grok-wall failover playbook — route all LE to free tools when Grok EXHAUSTED
-- `claimed` `job-7aaf6e755c074214` — Decider↔Z L: requirements intake + clarify-when-unclear (sit-room owner channel)
-- `claimed` `job-3c3592ff644e459a` — Decider: encode free/box-first standing + CHECKER
-- `claimed` `job-33d859b1b97c4f53` — OWNER REFINE: Arena Decider plan/review rung (Z L ✅ t393)
+- (none open)
 
 ## Focus — cold spare (Jarvis PIC)
-- `claimed` `job-5f9d44b76bf7422b` — Cold spare box P0: failover plan for Heartbeat/ops (not VPS)
-- `claimed` `job-37d1f89e53384c2b` — Cold spare box: cheapest second Grok Bot computer / machine options research
+- (none open)
 
 ## Briefs present
 - handoff base: True (12168 B)
@@ -35,7 +30,7 @@ usage % not stamped this cycle (Grok1 stamps on natural wake only — no poll)
 - opencode: no
 - pi: yes
 - orca: no
-- ollama: yes
+- ollama: no
 - fleet_assign_hop: yes
 - gemini_cli: yes
 
