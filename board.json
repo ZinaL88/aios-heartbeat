@@ -1,5 +1,5 @@
 {
-  "written_at_hkt": "2027-01-02 10:14 HKT",
+  "written_at_hkt": "2027-01-02 10:25 HKT",
   "queue": [
     {
       "name": "Lenny's Podcast",
@@ -162,13 +162,13 @@
       "channel_id": "UCROR3SZDrohSela1sjD1STg",
       "skip": false,
       "reason": "",
-      "captions_done": 103,
+      "captions_done": 0,
       "captions_left": 0,
-      "stt_done": 103,
-      "stt_left": 40,
-      "videos_total": 144,
-      "status": "waiting_stt",
-      "label": "Waiting STT"
+      "stt_done": 0,
+      "stt_left": 0,
+      "videos_total": 0,
+      "status": "not_started",
+      "label": "Not started"
     },
     {
       "name": "Alan",
@@ -2882,21 +2882,6 @@
     },
     {
       "last_artifact_mtime": "2026-12-20T10:21:42Z",
-      "id": "UCROR3SZDrohSela1sjD1STg",
-      "title": "王理元",
-      "kind": "channel",
-      "videos_total": 144,
-      "videos_source": "inventory",
-      "captions_done": 103,
-      "captions_left": 0,
-      "stt_done": 103,
-      "stt_left": 40,
-      "status": "waiting_stt",
-      "label": "Waiting STT",
-      "skip": false
-    },
-    {
-      "last_artifact_mtime": "2026-12-20T10:21:42Z",
       "id": "UC1CXs5dtO8_Zrsm-48saJfg",
       "title": "Vicky Zhao",
       "kind": "channel",
@@ -3448,6 +3433,21 @@
       "stt_left": 1,
       "status": "waiting_stt",
       "label": "Waiting STT",
+      "skip": false
+    },
+    {
+      "last_artifact_mtime": null,
+      "id": "UCROR3SZDrohSela1sjD1STg",
+      "title": "王理元",
+      "kind": "channel",
+      "videos_total": 0,
+      "videos_source": "none",
+      "captions_done": 0,
+      "captions_left": 0,
+      "stt_done": 0,
+      "stt_left": 0,
+      "status": "not_started",
+      "label": "Not started",
       "skip": false
     },
     {
